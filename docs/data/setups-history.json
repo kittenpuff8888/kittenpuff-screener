@@ -1,67 +1,7 @@
 {
  "schemaVersion": 1,
- "asOf": "2026-11-27",
+ "asOf": "2026-11-30",
  "entries": [
-  {
-   "date": "2026-10-20",
-   "ticker": "BDKR",
-   "score": 55,
-   "close": 171.0,
-   "target": 192,
-   "invalidation": 151.47,
-   "outcome": "undecided",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-20",
-   "ticker": "BDMN",
-   "score": 55,
-   "close": 4480.0,
-   "target": 4638,
-   "invalidation": 4158.0,
-   "outcome": "target",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-20",
-   "ticker": "BFIN",
-   "score": 55,
-   "close": 745.0,
-   "target": 830,
-   "invalidation": 668.25,
-   "outcome": "target",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-20",
-   "ticker": "BSML",
-   "score": 55,
-   "close": 530.0,
-   "target": 526,
-   "invalidation": 463.32,
-   "outcome": "target",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-20",
-   "ticker": "ENRG",
-   "score": 55,
-   "close": 865.0,
-   "target": 1082,
-   "invalidation": 782.1,
-   "outcome": "invalidated",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-20",
-   "ticker": "GULA",
-   "score": 55,
-   "close": 785.0,
-   "target": 755,
-   "invalidation": 658.35,
-   "outcome": "target",
-   "barsObserved": 5
-  },
   {
    "date": "2026-10-20",
    "ticker": "ITMG",
@@ -1860,7 +1800,7 @@
    "target": 446,
    "invalidation": 350,
    "outcome": "target",
-   "barsObserved": 4
+   "barsObserved": 5
   },
   {
    "date": "2026-11-23",
@@ -1870,7 +1810,7 @@
    "target": 364,
    "invalidation": 320.76,
    "outcome": "target",
-   "barsObserved": 4
+   "barsObserved": 5
   },
   {
    "date": "2026-11-23",
@@ -1879,8 +1819,8 @@
    "close": 915.0,
    "target": 1028,
    "invalidation": 881.1,
-   "outcome": "open",
-   "barsObserved": 4
+   "outcome": "target",
+   "barsObserved": 5
   },
   {
    "date": "2026-11-23",
@@ -1889,8 +1829,8 @@
    "close": 27975.0,
    "target": 30762,
    "invalidation": 26754.75,
-   "outcome": "open",
-   "barsObserved": 4
+   "outcome": "undecided",
+   "barsObserved": 5
   },
   {
    "date": "2026-11-23",
@@ -1899,8 +1839,8 @@
    "close": 1165.0,
    "target": 1300,
    "invalidation": 1113.75,
-   "outcome": "open",
-   "barsObserved": 4
+   "outcome": "target",
+   "barsObserved": 5
   },
   {
    "date": "2026-11-24",
@@ -1909,8 +1849,8 @@
    "close": 930.0,
    "target": 1028,
    "invalidation": 881.1,
-   "outcome": "open",
-   "barsObserved": 3
+   "outcome": "target",
+   "barsObserved": 4
   },
   {
    "date": "2026-11-24",
@@ -1920,7 +1860,7 @@
    "target": 30762,
    "invalidation": 26754.75,
    "outcome": "open",
-   "barsObserved": 3
+   "barsObserved": 4
   },
   {
    "date": "2026-11-24",
@@ -1929,8 +1869,8 @@
    "close": 1170.0,
    "target": 1275,
    "invalidation": 1113.75,
-   "outcome": "open",
-   "barsObserved": 3
+   "outcome": "target",
+   "barsObserved": 4
   },
   {
    "date": "2026-11-24",
@@ -1940,7 +1880,7 @@
    "target": 1535,
    "invalidation": 1212.75,
    "outcome": "open",
-   "barsObserved": 3
+   "barsObserved": 4
   },
   {
    "date": "2026-11-25",
@@ -1950,7 +1890,7 @@
    "target": 1178,
    "invalidation": 1009.8,
    "outcome": "open",
-   "barsObserved": 2
+   "barsObserved": 3
   },
   {
    "date": "2026-11-25",
@@ -1960,7 +1900,7 @@
    "target": 30762,
    "invalidation": 26754.75,
    "outcome": "open",
-   "barsObserved": 2
+   "barsObserved": 3
   },
   {
    "date": "2026-11-26",
@@ -1969,8 +1909,8 @@
    "close": 368.0,
    "target": 405,
    "invalidation": 342,
-   "outcome": "open",
-   "barsObserved": 1
+   "outcome": "target",
+   "barsObserved": 2
   },
   {
    "date": "2026-11-26",
@@ -1980,7 +1920,7 @@
    "target": 1160,
    "invalidation": 1009.8,
    "outcome": "open",
-   "barsObserved": 1
+   "barsObserved": 2
   },
   {
    "date": "2026-11-26",
@@ -1990,7 +1930,7 @@
    "target": 672,
    "invalidation": 554.4,
    "outcome": "open",
-   "barsObserved": 1
+   "barsObserved": 2
   },
   {
    "date": "2026-11-26",
@@ -2000,14 +1940,74 @@
    "target": 413,
    "invalidation": 356.4,
    "outcome": "open",
+   "barsObserved": 2
+  },
+  {
+   "date": "2026-11-27",
+   "ticker": "MARK",
+   "score": 75,
+   "close": 1005.0,
+   "target": 1070,
+   "invalidation": 979,
+   "outcome": "open",
+   "barsObserved": 1
+  },
+  {
+   "date": "2026-11-27",
+   "ticker": "MAPI",
+   "score": 70,
+   "close": 1035.0,
+   "target": 1160,
+   "invalidation": 1009.8,
+   "outcome": "open",
+   "barsObserved": 1
+  },
+  {
+   "date": "2026-11-27",
+   "ticker": "DKHH",
+   "score": 65,
+   "close": 98.0,
+   "target": 126,
+   "invalidation": 96,
+   "outcome": "open",
+   "barsObserved": 1
+  },
+  {
+   "date": "2026-11-27",
+   "ticker": "PANI",
+   "score": 60,
+   "close": 3430.0,
+   "target": 3695,
+   "invalidation": 3247.2,
+   "outcome": "open",
+   "barsObserved": 1
+  },
+  {
+   "date": "2026-11-27",
+   "ticker": "CYBR",
+   "score": 55,
+   "close": 380.0,
+   "target": 432,
+   "invalidation": 342,
+   "outcome": "open",
+   "barsObserved": 1
+  },
+  {
+   "date": "2026-11-27",
+   "ticker": "JPFA",
+   "score": 55,
+   "close": 1450.0,
+   "target": 1585,
+   "invalidation": 1395.9,
+   "outcome": "open",
    "barsObserved": 1
   }
  ],
  "summary": {
-  "total": 622,
-  "decided": 471,
-  "targetFirst": 141,
-  "hitRate": 0.299
+  "total": 628,
+  "decided": 476,
+  "targetFirst": 146,
+  "hitRate": 0.307
  },
  "note": "Forward outcomes of published setups (5 bars). Small samples early on; analytics, not advice."
 }
