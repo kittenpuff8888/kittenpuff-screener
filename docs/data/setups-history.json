@@ -1,17 +1,7 @@
 {
  "schemaVersion": 1,
- "asOf": "2026-12-01",
+ "asOf": "2026-12-02",
  "entries": [
-  {
-   "date": "2026-10-20",
-   "ticker": "ITMG",
-   "score": 55,
-   "close": 24150.0,
-   "target": 23888,
-   "invalidation": 21309.75,
-   "outcome": "target",
-   "barsObserved": 5
-  },
   {
    "date": "2026-10-20",
    "ticker": "MAPI",
@@ -1889,8 +1879,8 @@
    "close": 1040.0,
    "target": 1178,
    "invalidation": 1009.8,
-   "outcome": "open",
-   "barsObserved": 4
+   "outcome": "undecided",
+   "barsObserved": 5
   },
   {
    "date": "2026-11-25",
@@ -1899,8 +1889,8 @@
    "close": 27975.0,
    "target": 30762,
    "invalidation": 26754.75,
-   "outcome": "open",
-   "barsObserved": 4
+   "outcome": "undecided",
+   "barsObserved": 5
   },
   {
    "date": "2026-11-26",
@@ -1910,7 +1900,7 @@
    "target": 405,
    "invalidation": 342,
    "outcome": "target",
-   "barsObserved": 3
+   "barsObserved": 4
   },
   {
    "date": "2026-11-26",
@@ -1920,7 +1910,7 @@
    "target": 1160,
    "invalidation": 1009.8,
    "outcome": "open",
-   "barsObserved": 3
+   "barsObserved": 4
   },
   {
    "date": "2026-11-26",
@@ -1930,7 +1920,7 @@
    "target": 672,
    "invalidation": 554.4,
    "outcome": "open",
-   "barsObserved": 3
+   "barsObserved": 4
   },
   {
    "date": "2026-11-26",
@@ -1940,7 +1930,7 @@
    "target": 413,
    "invalidation": 356.4,
    "outcome": "target",
-   "barsObserved": 3
+   "barsObserved": 4
   },
   {
    "date": "2026-11-27",
@@ -1950,7 +1940,7 @@
    "target": 1070,
    "invalidation": 979,
    "outcome": "open",
-   "barsObserved": 2
+   "barsObserved": 3
   },
   {
    "date": "2026-11-27",
@@ -1960,7 +1950,7 @@
    "target": 1160,
    "invalidation": 1009.8,
    "outcome": "open",
-   "barsObserved": 2
+   "barsObserved": 3
   },
   {
    "date": "2026-11-27",
@@ -1970,7 +1960,7 @@
    "target": 126,
    "invalidation": 96,
    "outcome": "open",
-   "barsObserved": 2
+   "barsObserved": 3
   },
   {
    "date": "2026-11-27",
@@ -1980,7 +1970,7 @@
    "target": 3695,
    "invalidation": 3247.2,
    "outcome": "open",
-   "barsObserved": 2
+   "barsObserved": 3
   },
   {
    "date": "2026-11-27",
@@ -1990,7 +1980,7 @@
    "target": 432,
    "invalidation": 342,
    "outcome": "open",
-   "barsObserved": 2
+   "barsObserved": 3
   },
   {
    "date": "2026-11-27",
@@ -2000,11 +1990,21 @@
    "target": 1585,
    "invalidation": 1395.9,
    "outcome": "open",
-   "barsObserved": 2
+   "barsObserved": 3
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "PGEO",
+   "score": 70,
+   "close": 870.0,
+   "target": 900,
+   "invalidation": 826.65,
+   "outcome": "open",
+   "barsObserved": 1
   }
  ],
  "summary": {
-  "total": 628,
+  "total": 629,
   "decided": 477,
   "targetFirst": 147,
   "hitRate": 0.308
