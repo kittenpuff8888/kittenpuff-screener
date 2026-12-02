@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "timestamp": "2026-10-28T03:08:56.421812+07:00",
-      "marketDate": "2026-10-27",
-      "status": "STARTED",
-      "message": "Daily update pipeline started."
-    },
-    {
-      "timestamp": "2026-10-28T04:29:33.092869+07:00",
-      "marketDate": "2026-10-27",
-      "status": "SUCCESS",
-      "message": "Created and validated a new dated snapshot."
-    },
-    {
       "timestamp": "2026-10-29T00:54:30.000703+07:00",
       "marketDate": "2026-10-28",
       "status": "STARTED",
@@ -599,6 +587,18 @@
       "marketDate": "2026-11-30",
       "status": "NO_CHANGE",
       "message": "Dataset already published; last successful snapshot preserved."
+    },
+    {
+      "timestamp": "2026-12-02T14:15:34.266823+07:00",
+      "marketDate": "2026-12-01",
+      "status": "STARTED",
+      "message": "Daily update pipeline started."
+    },
+    {
+      "timestamp": "2026-12-02T15:36:13.826309+07:00",
+      "marketDate": "2026-12-01",
+      "status": "SUCCESS",
+      "message": "Created and validated a new dated snapshot."
     }
   ]
 }
