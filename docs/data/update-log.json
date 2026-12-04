@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "timestamp": "2026-10-30T04:58:12.493868+07:00",
-      "marketDate": "2026-10-29",
-      "status": "SUCCESS",
-      "message": "Created and validated a new dated snapshot."
-    },
-    {
-      "timestamp": "2026-10-31T00:44:30.609008+07:00",
-      "marketDate": "2026-10-30",
-      "status": "STARTED",
-      "message": "Daily update pipeline started."
-    },
-    {
       "timestamp": "2026-10-31T02:01:28.449165+07:00",
       "marketDate": "2026-10-30",
       "status": "NO_DATA",
@@ -599,6 +587,18 @@
       "marketDate": "2026-12-03",
       "status": "FAILED",
       "message": "CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/kittenpuff-screener/kittenpuff-screener/scripts/validate_data.py']' returned non-zero exit status 1."
+    },
+    {
+      "timestamp": "2026-12-05T01:20:55.871454+07:00",
+      "marketDate": "2026-12-04",
+      "status": "STARTED",
+      "message": "Daily update pipeline started."
+    },
+    {
+      "timestamp": "2026-12-05T02:45:38.118269+07:00",
+      "marketDate": "2026-12-04",
+      "status": "NO_DATA",
+      "message": "No valid IDX session was available for 2026-12-04; latest observed OHLCV date was 2026-12-03. The last successful snapshot was preserved."
     }
   ]
 }

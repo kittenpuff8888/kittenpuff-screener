@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-02T21:16:37.300182+07:00",
+ "generatedAt": "2026-12-05T02:48:42.183207+07:00",
  "marketDate": "2026-12-02",
  "universe": {
   "size": 919,
@@ -15,45 +15,9 @@
    "delistedCount": 0
   },
   "liveIdxRosterDiffReason": "IDX roster diff not yet computed this run",
-  "auditedAt": "2026-12-02T21:16:25.291059+07:00"
+  "auditedAt": "2026-12-05T02:48:28.444848+07:00"
  },
  "runLog": [
-  {
-   "timestamp": "2026-12-01T08:33:39.209210+07:00",
-   "marketDate": "2026-11-30",
-   "status": "SUCCESS",
-   "message": "Created and validated a new dated snapshot."
-  },
-  {
-   "timestamp": "2026-12-01T10:17:23.667830+07:00",
-   "marketDate": "2026-11-30",
-   "status": "NO_CHANGE",
-   "message": "Dataset already published; last successful snapshot preserved."
-  },
-  {
-   "timestamp": "2026-12-01T11:50:50.691490+07:00",
-   "marketDate": "2026-11-30",
-   "status": "NO_CHANGE",
-   "message": "Dataset already published; last successful snapshot preserved."
-  },
-  {
-   "timestamp": "2026-12-02T14:15:34.266823+07:00",
-   "marketDate": "2026-12-01",
-   "status": "STARTED",
-   "message": "Daily update pipeline started."
-  },
-  {
-   "timestamp": "2026-12-02T15:36:13.826309+07:00",
-   "marketDate": "2026-12-01",
-   "status": "SUCCESS",
-   "message": "Created and validated a new dated snapshot."
-  },
-  {
-   "timestamp": "2026-12-02T15:56:45.713572+07:00",
-   "marketDate": "2026-12-01",
-   "status": "NO_CHANGE",
-   "message": "Dataset already published; last successful snapshot preserved."
-  },
   {
    "timestamp": "2026-12-02T19:52:08.793045+07:00",
    "marketDate": "2026-12-02",
@@ -65,6 +29,42 @@
    "marketDate": "2026-12-02",
    "status": "SUCCESS",
    "message": "Created and validated a new dated snapshot."
+  },
+  {
+   "timestamp": "2026-12-03T19:02:29.800007+07:00",
+   "marketDate": "2026-12-03",
+   "status": "STARTED",
+   "message": "Daily update pipeline started."
+  },
+  {
+   "timestamp": "2026-12-03T20:21:11.951167+07:00",
+   "marketDate": "2026-12-03",
+   "status": "FAILED",
+   "message": "CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/kittenpuff-screener/kittenpuff-screener/scripts/validate_data.py']' returned non-zero exit status 1."
+  },
+  {
+   "timestamp": "2026-12-03T22:22:21.080999+07:00",
+   "marketDate": "2026-12-03",
+   "status": "STARTED",
+   "message": "Daily update pipeline started."
+  },
+  {
+   "timestamp": "2026-12-03T23:45:10.810106+07:00",
+   "marketDate": "2026-12-03",
+   "status": "FAILED",
+   "message": "CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/kittenpuff-screener/kittenpuff-screener/scripts/validate_data.py']' returned non-zero exit status 1."
+  },
+  {
+   "timestamp": "2026-12-05T01:20:55.871454+07:00",
+   "marketDate": "2026-12-04",
+   "status": "STARTED",
+   "message": "Daily update pipeline started."
+  },
+  {
+   "timestamp": "2026-12-05T02:45:38.118269+07:00",
+   "marketDate": "2026-12-04",
+   "status": "NO_DATA",
+   "message": "No valid IDX session was available for 2026-12-04; latest observed OHLCV date was 2026-12-03. The last successful snapshot was preserved."
   }
  ],
  "qaSummary": {
@@ -93,16 +93,12 @@
  "parity": {
   "status": "OK",
   "method": "Dual-source agreement (cached vs fresh yfinance; Investing.com adapter available in rebuild_backend/providers). True TradingView data needs a paid feed.",
-  "lastChecked": "2026-12-02T21:16:27.219340+07:00",
-  "checked": 11,
+  "lastChecked": "2026-12-05T02:48:31.179077+07:00",
+  "checked": 13,
   "failures": [],
   "results": [
    {
     "ticker": "ANTM",
-    "status": "ERROR: TypeError"
-   },
-   {
-    "ticker": "ARGO",
     "status": "ERROR: TypeError"
    },
    {
@@ -118,23 +114,35 @@
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "BBTN",
+    "ticker": "BSSR",
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "HMSP",
+    "ticker": "DPUM",
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "MTSM",
+    "ticker": "FMII",
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "PGEO",
+    "ticker": "GOOD",
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "PZZA",
+    "ticker": "IPPE",
+    "status": "ERROR: TypeError"
+   },
+   {
+    "ticker": "MANG",
+    "status": "ERROR: TypeError"
+   },
+   {
+    "ticker": "PNLF",
+    "status": "ERROR: TypeError"
+   },
+   {
+    "ticker": "SEMA",
     "status": "ERROR: TypeError"
    },
    {
