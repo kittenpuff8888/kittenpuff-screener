@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-05T02:48:42.183207+07:00",
+ "generatedAt": "2026-12-05T04:15:29.910265+07:00",
  "marketDate": "2026-12-02",
  "universe": {
   "size": 919,
@@ -15,7 +15,7 @@
    "delistedCount": 0
   },
   "liveIdxRosterDiffReason": "IDX roster diff not yet computed this run",
-  "auditedAt": "2026-12-05T02:48:28.444848+07:00"
+  "auditedAt": "2026-12-05T04:15:17.959466+07:00"
  },
  "runLog": [
   {
@@ -55,13 +55,13 @@
    "message": "CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/kittenpuff-screener/kittenpuff-screener/scripts/validate_data.py']' returned non-zero exit status 1."
   },
   {
-   "timestamp": "2026-12-05T01:20:55.871454+07:00",
+   "timestamp": "2026-12-05T02:51:51.111821+07:00",
    "marketDate": "2026-12-04",
    "status": "STARTED",
    "message": "Daily update pipeline started."
   },
   {
-   "timestamp": "2026-12-05T02:45:38.118269+07:00",
+   "timestamp": "2026-12-05T04:13:49.543222+07:00",
    "marketDate": "2026-12-04",
    "status": "NO_DATA",
    "message": "No valid IDX session was available for 2026-12-04; latest observed OHLCV date was 2026-12-03. The last successful snapshot was preserved."
@@ -93,7 +93,7 @@
  "parity": {
   "status": "OK",
   "method": "Dual-source agreement (cached vs fresh yfinance; Investing.com adapter available in rebuild_backend/providers). True TradingView data needs a paid feed.",
-  "lastChecked": "2026-12-05T02:48:31.179077+07:00",
+  "lastChecked": "2026-12-05T04:15:19.670554+07:00",
   "checked": 13,
   "failures": [],
   "results": [
