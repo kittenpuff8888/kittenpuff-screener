@@ -1,0 +1,211 @@
+{
+ "schemaVersion": 1,
+ "marketDate": "2026-12-04",
+ "generatedAt": "2026-12-05T07:06:28.244372+07:00",
+ "config": {
+  "minMedianValueTraded": 1000000000,
+  "minScore": 55,
+  "cvdLookback": 20,
+  "divergenceLookback": 30,
+  "sweepLookback": 20,
+  "recentIpoMaxBars": 90,
+  "weights": {
+   "location": 25,
+   "structure": 25,
+   "orderflow": 25,
+   "ownership": 15,
+   "liquidity": 10
+  }
+ },
+ "methodology": "CVD is approximated from candle structure + volume (labelled 'approx.'); KSEI is monthly-lagged context; outputs are screening analytics, not trade advice.",
+ "count": 2,
+ "setups": [
+  {
+   "ticker": "AALI",
+   "name": "Astra Agro Lestari Tbk.",
+   "sector": "Others",
+   "close": 9700.0,
+   "score": 80,
+   "components": {
+    "location": 25,
+    "structure": 25,
+    "orderflow": 20,
+    "ownership": 0,
+    "liquidity": 10
+   },
+   "entryZone": 9683,
+   "invalidation": 9454,
+   "target": 9968,
+   "medianValueTraded20": 15608270000,
+   "rvol": 0.9064611623275846,
+   "isRecentIpo": false,
+   "kseiFootprint": {
+    "available": true,
+    "asOf": "2026-08-31",
+    "netDeltaPP": 0.0,
+    "accumulation": false,
+    "changes": []
+   },
+   "cvdSpark": [
+    -17877193,
+    -9827193,
+    -8949365,
+    -10457665,
+    -8832403,
+    -8640680,
+    -9662947,
+    -8490629,
+    -10815429,
+    -9588204,
+    -9264932,
+    -9508582,
+    -8959582,
+    -6858582,
+    -5916349,
+    -5551412,
+    -5551412,
+    -6451412,
+    -7250225,
+    -7649302,
+    -8795625,
+    -9042158,
+    -9433918,
+    -8800438,
+    -9090538,
+    -9090538,
+    -9090538,
+    -7079352,
+    -8429552,
+    -7535607
+   ],
+   "dataSource": "yfinance",
+   "why": "at POI PrevY +3SD; bullish CHoCH (Swing Bullish CHoCH); failed breakdown: low swept and reclaimed; CVD(approx.) bullish divergence at lows",
+   "history": {
+    "signals": 15,
+    "hitRate": 0.93,
+    "note": "price-only core signal history for this ticker; small sample"
+   },
+   "tradingView": "https://www.tradingview.com/chart/?symbol=IDX%3AAALI"
+  },
+  {
+   "ticker": "SEMA",
+   "name": "Semacom Integrated Tbk.",
+   "sector": "Others",
+   "close": 364.0,
+   "score": 65,
+   "components": {
+    "location": 25,
+    "structure": 20,
+    "orderflow": 15,
+    "ownership": 0,
+    "liquidity": 5
+   },
+   "entryZone": 366,
+   "invalidation": 355,
+   "target": 467,
+   "medianValueTraded20": 3924309200,
+   "rvol": 1.03650706022929,
+   "isRecentIpo": false,
+   "kseiFootprint": {
+    "available": true,
+    "asOf": "2026-08-31",
+    "netDeltaPP": 0.0,
+    "accumulation": false,
+    "changes": []
+   },
+   "cvdSpark": [
+    51790660,
+    1564660,
+    58579034,
+    33922134,
+    25757934,
+    -2507166,
+    -14559166,
+    -14559166,
+    -7003621,
+    -11576654,
+    -14336365,
+    -29212661,
+    -32456461,
+    -31564124,
+    -32927464,
+    9815561,
+    9815561,
+    1260661,
+    420928,
+    5705470,
+    3251337,
+    1081991,
+    1513558,
+    -47364642,
+    -62306242,
+    -55282342,
+    -45301809,
+    -31123536,
+    -19505536,
+    -17901945
+   ],
+   "dataSource": "yfinance",
+   "why": "at POI OB Bear High; failed breakdown: low swept and reclaimed; CVD(approx.) bullish divergence at lows",
+   "history": {
+    "signals": 7,
+    "hitRate": 0.57,
+    "note": "price-only core signal history for this ticker; small sample"
+   },
+   "tradingView": "https://www.tradingview.com/chart/?symbol=IDX%3ASEMA"
+  }
+ ],
+ "quarantined": [
+  {
+   "ticker": "BNBR",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2026-05-13->2026-05-18 (175.0->111.68468475341797)"
+   ]
+  },
+  {
+   "ticker": "COCO",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2026-06-26->2026-06-29 (170.0->83.19244384765625)"
+   ]
+  },
+  {
+   "ticker": "FORU",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2026-09-11->2026-09-14 (3720.0->238.4088592529297)"
+   ]
+  },
+  {
+   "ticker": "INET",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2025-12-24->2025-12-29 (750.0->454.43414306640625)"
+   ]
+  },
+  {
+   "ticker": "MKNT",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2026-10-16->2026-10-19 (1.0->2.0)",
+    "move beyond ARA/ARB bound 2026-10-19->2026-10-20 (2.0->3.0)"
+   ]
+  },
+  {
+   "ticker": "PACK",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2026-01-09->2026-01-12 (3280.0->272.0)"
+   ]
+  },
+  {
+   "ticker": "PPGL",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2026-10-23->2026-10-26 (468.0->280.79998779296875)"
+   ]
+  }
+ ],
+ "scanned": 919
+}

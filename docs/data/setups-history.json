@@ -1,37 +1,7 @@
 {
  "schemaVersion": 1,
- "asOf": "2026-12-02",
+ "asOf": "2026-12-04",
  "entries": [
-  {
-   "date": "2026-10-20",
-   "ticker": "MAPI",
-   "score": 55,
-   "close": 1325.0,
-   "target": 1382,
-   "invalidation": 1178.1,
-   "outcome": "target",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-20",
-   "ticker": "MARK",
-   "score": 55,
-   "close": 1115.0,
-   "target": 1085,
-   "invalidation": 925.65,
-   "outcome": "target",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-20",
-   "ticker": "MEJA",
-   "score": 55,
-   "close": 101.0,
-   "target": 134,
-   "invalidation": 94.05,
-   "outcome": "invalidated",
-   "barsObserved": 5
-  },
   {
    "date": "2026-10-20",
    "ticker": "PSAB",
@@ -1900,7 +1870,7 @@
    "target": 405,
    "invalidation": 342,
    "outcome": "target",
-   "barsObserved": 4
+   "barsObserved": 5
   },
   {
    "date": "2026-11-26",
@@ -1909,8 +1879,8 @@
    "close": 1025.0,
    "target": 1160,
    "invalidation": 1009.8,
-   "outcome": "open",
-   "barsObserved": 4
+   "outcome": "undecided",
+   "barsObserved": 5
   },
   {
    "date": "2026-11-26",
@@ -1919,8 +1889,8 @@
    "close": 585.0,
    "target": 672,
    "invalidation": 554.4,
-   "outcome": "open",
-   "barsObserved": 4
+   "outcome": "undecided",
+   "barsObserved": 5
   },
   {
    "date": "2026-11-26",
@@ -1930,7 +1900,7 @@
    "target": 413,
    "invalidation": 356.4,
    "outcome": "target",
-   "barsObserved": 4
+   "barsObserved": 5
   },
   {
    "date": "2026-11-27",
@@ -1939,8 +1909,8 @@
    "close": 1005.0,
    "target": 1070,
    "invalidation": 979,
-   "outcome": "open",
-   "barsObserved": 3
+   "outcome": "undecided",
+   "barsObserved": 5
   },
   {
    "date": "2026-11-27",
@@ -1949,8 +1919,8 @@
    "close": 1035.0,
    "target": 1160,
    "invalidation": 1009.8,
-   "outcome": "open",
-   "barsObserved": 3
+   "outcome": "undecided",
+   "barsObserved": 5
   },
   {
    "date": "2026-11-27",
@@ -1959,8 +1929,8 @@
    "close": 98.0,
    "target": 126,
    "invalidation": 96,
-   "outcome": "open",
-   "barsObserved": 3
+   "outcome": "undecided",
+   "barsObserved": 5
   },
   {
    "date": "2026-11-27",
@@ -1969,8 +1939,8 @@
    "close": 3430.0,
    "target": 3695,
    "invalidation": 3247.2,
-   "outcome": "open",
-   "barsObserved": 3
+   "outcome": "invalidated",
+   "barsObserved": 5
   },
   {
    "date": "2026-11-27",
@@ -1979,8 +1949,8 @@
    "close": 380.0,
    "target": 432,
    "invalidation": 342,
-   "outcome": "open",
-   "barsObserved": 3
+   "outcome": "undecided",
+   "barsObserved": 5
   },
   {
    "date": "2026-11-27",
@@ -1989,8 +1959,8 @@
    "close": 1450.0,
    "target": 1585,
    "invalidation": 1395.9,
-   "outcome": "open",
-   "barsObserved": 3
+   "outcome": "undecided",
+   "barsObserved": 5
   },
   {
    "date": "2026-12-01",
@@ -1999,15 +1969,45 @@
    "close": 870.0,
    "target": 900,
    "invalidation": 826.65,
+   "outcome": "target",
+   "barsObserved": 3
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "DPUM",
+   "score": 70,
+   "close": 92.0,
+   "target": 128,
+   "invalidation": 75,
    "outcome": "open",
-   "barsObserved": 1
+   "barsObserved": 2
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "BSSR",
+   "score": 65,
+   "close": 4990.0,
+   "target": 4965,
+   "invalidation": 4732.2,
+   "outcome": "target",
+   "barsObserved": 2
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "SEMA",
+   "score": 65,
+   "close": 336.0,
+   "target": 467,
+   "invalidation": 328,
+   "outcome": "open",
+   "barsObserved": 2
   }
  ],
  "summary": {
-  "total": 629,
-  "decided": 477,
-  "targetFirst": 147,
-  "hitRate": 0.308
+  "total": 632,
+  "decided": 480,
+  "targetFirst": 149,
+  "hitRate": 0.31
  },
  "note": "Forward outcomes of published setups (5 bars). Small samples early on; analytics, not advice."
 }
