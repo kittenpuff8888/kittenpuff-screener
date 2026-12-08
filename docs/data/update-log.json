@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "timestamp": "2026-11-03T08:36:39.590224+07:00",
-      "marketDate": "2026-11-02",
-      "status": "SUCCESS",
-      "message": "Created and validated a new dated snapshot."
-    },
-    {
-      "timestamp": "2026-11-04T01:51:28.906089+07:00",
-      "marketDate": "2026-11-03",
-      "status": "STARTED",
-      "message": "Daily update pipeline started."
-    },
-    {
       "timestamp": "2026-11-04T03:31:32.866836+07:00",
       "marketDate": "2026-11-03",
       "status": "NO_DATA",
@@ -599,6 +587,18 @@
       "marketDate": "2026-12-07",
       "status": "NO_CHANGE",
       "message": "Dataset already published; last successful snapshot preserved."
+    },
+    {
+      "timestamp": "2026-12-09T04:35:05.621355+07:00",
+      "marketDate": "2026-12-08",
+      "status": "STARTED",
+      "message": "Daily update pipeline started."
+    },
+    {
+      "timestamp": "2026-12-09T06:01:24.928001+07:00",
+      "marketDate": "2026-12-08",
+      "status": "FAILED",
+      "message": "RuntimeError: Archive validation failed: 2026-12-08 was not added to manifest.json."
     }
   ]
 }
