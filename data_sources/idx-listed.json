@@ -3,7 +3,7 @@
   "source": "IDX Daftar Saham (data_sources/ksei-data-source.xlsx, TICKER LIST)",
   "asOf": "2026-08-31",
   "count": 962,
-  "generatedAt": "2026-12-08T02:01:45.485047+00:00",
+  "generatedAt": "2026-12-08T02:42:23.274240+00:00",
   "records": [
     {
       "ticker": "MGLV",
