@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-05T07:06:28.985083+07:00",
- "marketDate": "2026-12-04",
+ "generatedAt": "2026-12-08T07:38:45.459654+07:00",
+ "marketDate": "2026-12-07",
  "universe": {
-  "size": 919,
+  "size": 918,
   "source": "KSEI workbook roster",
   "liveIdxRosterDiff": {
    "rosterSource": "data_sources/idx-listed.json (IDX Daftar Saham (data_sources/ksei-data-source.xlsx, TICKER LIST))",
@@ -15,21 +15,9 @@
    "delistedCount": 0
   },
   "liveIdxRosterDiffReason": "IDX roster diff not yet computed this run",
-  "auditedAt": "2026-12-05T07:06:16.204996+07:00"
+  "auditedAt": "2026-12-08T07:38:35.407708+07:00"
  },
  "runLog": [
-  {
-   "timestamp": "2026-12-03T19:02:29.800007+07:00",
-   "marketDate": "2026-12-03",
-   "status": "STARTED",
-   "message": "Daily update pipeline started."
-  },
-  {
-   "timestamp": "2026-12-03T20:21:11.951167+07:00",
-   "marketDate": "2026-12-03",
-   "status": "FAILED",
-   "message": "CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/kittenpuff-screener/kittenpuff-screener/scripts/validate_data.py']' returned non-zero exit status 1."
-  },
   {
    "timestamp": "2026-12-03T22:22:21.080999+07:00",
    "marketDate": "2026-12-03",
@@ -65,6 +53,18 @@
    "marketDate": "2026-12-04",
    "status": "SUCCESS",
    "message": "Created and validated a new dated snapshot."
+  },
+  {
+   "timestamp": "2026-12-08T06:15:42.651730+07:00",
+   "marketDate": "2026-12-07",
+   "status": "STARTED",
+   "message": "Daily update pipeline started."
+  },
+  {
+   "timestamp": "2026-12-08T07:36:50.423384+07:00",
+   "marketDate": "2026-12-07",
+   "status": "SUCCESS",
+   "message": "Created and validated a new dated snapshot."
   }
  ],
  "qaSummary": {
@@ -76,8 +76,8 @@
  "processingSummary": {
   "totalScanned": 962,
   "ok": 909,
-  "partial": 10,
-  "noData": 43
+  "partial": 9,
+  "noData": 44
  },
  "ksei": {
   "snapshots": [
@@ -93,16 +93,24 @@
  "parity": {
   "status": "OK",
   "method": "Dual-source agreement (cached vs fresh yfinance; Investing.com adapter available in rebuild_backend/providers). True TradingView data needs a paid feed.",
-  "lastChecked": "2026-12-05T07:06:17.905881+07:00",
-  "checked": 13,
+  "lastChecked": "2026-12-08T07:38:37.778149+07:00",
+  "checked": 12,
   "failures": [],
   "results": [
+   {
+    "ticker": "AALI",
+    "status": "ERROR: TypeError"
+   },
    {
     "ticker": "ANTM",
     "status": "ERROR: TypeError"
    },
    {
     "ticker": "ASII",
+    "status": "ERROR: TypeError"
+   },
+   {
+    "ticker": "BACH",
     "status": "ERROR: TypeError"
    },
    {
@@ -114,27 +122,15 @@
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "BFIN",
+    "ticker": "GZCO",
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "BSSR",
+    "ticker": "PBRX",
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "DPUM",
-    "status": "ERROR: TypeError"
-   },
-   {
-    "ticker": "HOMI",
-    "status": "ERROR: TypeError"
-   },
-   {
-    "ticker": "IOTF",
-    "status": "ERROR: TypeError"
-   },
-   {
-    "ticker": "OMRE",
+    "ticker": "PBSA",
     "status": "ERROR: TypeError"
    },
    {
@@ -146,7 +142,7 @@
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "URBN",
+    "ticker": "YPAS",
     "status": "ERROR: TypeError"
    }
   ],
@@ -154,62 +150,62 @@
  },
  "setups": {
   "count": 2,
-  "scanned": 919,
+  "scanned": 918,
   "quarantined": 7,
   "spotCheckSample": [
    {
     "ticker": "ANTM",
-    "date": "2026-12-04",
-    "close": 2770.0,
-    "volume": 46965000.0,
+    "date": "2026-12-07",
+    "close": 2800.0,
+    "volume": 41559300.0,
     "source": "yfinance"
    },
    {
     "ticker": "ASII",
-    "date": "2026-12-04",
-    "close": 5700.0,
-    "volume": 28261500.0,
+    "date": "2026-12-07",
+    "close": 5650.0,
+    "volume": 45281700.0,
     "source": "yfinance"
    },
    {
     "ticker": "BBCA",
-    "date": "2026-12-04",
-    "close": 6100.0,
-    "volume": 147757300.0,
+    "date": "2026-12-07",
+    "close": 6050.0,
+    "volume": 80208700.0,
     "source": "yfinance"
    },
    {
     "ticker": "BBRI",
-    "date": "2026-12-04",
-    "close": 3100.0,
-    "volume": 134723100.0,
+    "date": "2026-12-07",
+    "close": 3080.0,
+    "volume": 106805900.0,
     "source": "yfinance"
    },
    {
     "ticker": "TLKM",
-    "date": "2026-12-04",
-    "close": 2120.0,
-    "volume": 104119300.0,
+    "date": "2026-12-07",
+    "close": 2080.0,
+    "volume": 62511000.0,
     "source": "yfinance"
    },
    {
     "ticker": "AALI",
-    "date": "2026-12-04",
-    "close": 9700.0,
+    "date": "2026-12-07",
+    "close": 9625.0,
     "volume": null,
     "source": "yfinance"
    },
    {
-    "ticker": "SEMA",
-    "date": "2026-12-04",
-    "close": 364.0,
+    "ticker": "BSSR",
+    "date": "2026-12-07",
+    "close": 4950.0,
     "volume": null,
     "source": "yfinance"
    }
   ],
   "forwardOutcomes": {
-   "total": 632,
-   "decided": 480,
+   "total": 634,
+   "decided": 481,
    "targetFirst": 149,
    "hitRate": 0.31
   }
@@ -219,50 +215,50 @@
   "tickers": [
    {
     "ticker": "ANTM",
-    "date": "2026-12-04",
-    "close": 2770.0,
-    "volume": 46965000.0,
+    "date": "2026-12-07",
+    "close": 2800.0,
+    "volume": 41559300.0,
     "source": "yfinance"
    },
    {
     "ticker": "ASII",
-    "date": "2026-12-04",
-    "close": 5700.0,
-    "volume": 28261500.0,
+    "date": "2026-12-07",
+    "close": 5650.0,
+    "volume": 45281700.0,
     "source": "yfinance"
    },
    {
     "ticker": "BBCA",
-    "date": "2026-12-04",
-    "close": 6100.0,
-    "volume": 147757300.0,
+    "date": "2026-12-07",
+    "close": 6050.0,
+    "volume": 80208700.0,
     "source": "yfinance"
    },
    {
     "ticker": "BBRI",
-    "date": "2026-12-04",
-    "close": 3100.0,
-    "volume": 134723100.0,
+    "date": "2026-12-07",
+    "close": 3080.0,
+    "volume": 106805900.0,
     "source": "yfinance"
    },
    {
     "ticker": "TLKM",
-    "date": "2026-12-04",
-    "close": 2120.0,
-    "volume": 104119300.0,
+    "date": "2026-12-07",
+    "close": 2080.0,
+    "volume": 62511000.0,
     "source": "yfinance"
    },
    {
     "ticker": "AALI",
-    "date": "2026-12-04",
-    "close": 9700.0,
+    "date": "2026-12-07",
+    "close": 9625.0,
     "volume": null,
     "source": "yfinance"
    },
    {
-    "ticker": "SEMA",
-    "date": "2026-12-04",
-    "close": 364.0,
+    "ticker": "BSSR",
+    "date": "2026-12-07",
+    "close": 4950.0,
     "volume": null,
     "source": "yfinance"
    }

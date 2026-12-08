@@ -1,27 +1,7 @@
 {
  "schemaVersion": 1,
- "asOf": "2026-12-04",
+ "asOf": "2026-12-07",
  "entries": [
-  {
-   "date": "2026-10-20",
-   "ticker": "PSAB",
-   "score": 55,
-   "close": 440.0,
-   "target": 488,
-   "invalidation": 411.84,
-   "outcome": "invalidated",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-20",
-   "ticker": "TAPG",
-   "score": 55,
-   "close": 1910.0,
-   "target": 1872,
-   "invalidation": 1628.55,
-   "outcome": "target",
-   "barsObserved": 5
-  },
   {
    "date": "2026-10-22",
    "ticker": "AALI",
@@ -1970,7 +1950,7 @@
    "target": 900,
    "invalidation": 826.65,
    "outcome": "target",
-   "barsObserved": 3
+   "barsObserved": 4
   },
   {
    "date": "2026-12-02",
@@ -1980,7 +1960,7 @@
    "target": 128,
    "invalidation": 75,
    "outcome": "open",
-   "barsObserved": 2
+   "barsObserved": 3
   },
   {
    "date": "2026-12-02",
@@ -1990,7 +1970,7 @@
    "target": 4965,
    "invalidation": 4732.2,
    "outcome": "target",
-   "barsObserved": 2
+   "barsObserved": 3
   },
   {
    "date": "2026-12-02",
@@ -2000,12 +1980,32 @@
    "target": 467,
    "invalidation": 328,
    "outcome": "open",
-   "barsObserved": 2
+   "barsObserved": 3
+  },
+  {
+   "date": "2026-12-04",
+   "ticker": "AALI",
+   "score": 80,
+   "close": 9700.0,
+   "target": 9968,
+   "invalidation": 9454,
+   "outcome": "open",
+   "barsObserved": 1
+  },
+  {
+   "date": "2026-12-04",
+   "ticker": "SEMA",
+   "score": 65,
+   "close": 364.0,
+   "target": 467,
+   "invalidation": 355,
+   "outcome": "invalidated",
+   "barsObserved": 1
   }
  ],
  "summary": {
-  "total": 632,
-  "decided": 480,
+  "total": 634,
+  "decided": 481,
   "targetFirst": 149,
   "hitRate": 0.31
  },
