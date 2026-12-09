@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "timestamp": "2026-11-04T03:41:46.550706+07:00",
+      "marketDate": "2026-11-03",
+      "status": "STARTED",
+      "message": "Daily update pipeline started."
+    },
+    {
       "timestamp": "2026-11-04T04:58:17.262316+07:00",
       "marketDate": "2026-11-03",
       "status": "NO_DATA",
@@ -599,6 +605,12 @@
       "marketDate": "2026-12-08",
       "status": "SUCCESS",
       "message": "Created and validated a new dated snapshot."
+    },
+    {
+      "timestamp": "2026-12-09T09:13:22.172011+07:00",
+      "marketDate": "2026-12-08",
+      "status": "NO_CHANGE",
+      "message": "Dataset already published; last successful snapshot preserved."
     }
   ]
 }
