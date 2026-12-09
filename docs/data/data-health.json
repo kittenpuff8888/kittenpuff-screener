@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-08T10:44:02.787213+07:00",
- "marketDate": "2026-12-07",
+ "generatedAt": "2026-12-09T07:33:06.279657+07:00",
+ "marketDate": "2026-12-08",
  "universe": {
   "size": 918,
   "source": "KSEI workbook roster",
@@ -15,21 +15,9 @@
    "delistedCount": 0
   },
   "liveIdxRosterDiffReason": "IDX roster diff not yet computed this run",
-  "auditedAt": "2026-12-08T10:43:49.573344+07:00"
+  "auditedAt": "2026-12-09T07:32:54.062039+07:00"
  },
  "runLog": [
-  {
-   "timestamp": "2026-12-05T02:51:51.111821+07:00",
-   "marketDate": "2026-12-04",
-   "status": "STARTED",
-   "message": "Daily update pipeline started."
-  },
-  {
-   "timestamp": "2026-12-05T04:13:49.543222+07:00",
-   "marketDate": "2026-12-04",
-   "status": "NO_DATA",
-   "message": "No valid IDX session was available for 2026-12-04; latest observed OHLCV date was 2026-12-03. The last successful snapshot was preserved."
-  },
   {
    "timestamp": "2026-12-05T05:41:07.753514+07:00",
    "marketDate": "2026-12-04",
@@ -65,6 +53,18 @@
    "marketDate": "2026-12-07",
    "status": "NO_CHANGE",
    "message": "Dataset already published; last successful snapshot preserved."
+  },
+  {
+   "timestamp": "2026-12-09T06:04:32.274319+07:00",
+   "marketDate": "2026-12-08",
+   "status": "STARTED",
+   "message": "Daily update pipeline started."
+  },
+  {
+   "timestamp": "2026-12-09T07:30:59.523592+07:00",
+   "marketDate": "2026-12-08",
+   "status": "SUCCESS",
+   "message": "Created and validated a new dated snapshot."
   }
  ],
  "qaSummary": {
@@ -75,8 +75,8 @@
  },
  "processingSummary": {
   "totalScanned": 962,
-  "ok": 909,
-  "partial": 9,
+  "ok": 908,
+  "partial": 10,
   "noData": 44
  },
  "ksei": {
@@ -93,7 +93,7 @@
  "parity": {
   "status": "OK",
   "method": "Dual-source agreement (cached vs fresh yfinance; Investing.com adapter available in rebuild_backend/providers). True TradingView data needs a paid feed.",
-  "lastChecked": "2026-12-08T10:43:52.048751+07:00",
+  "lastChecked": "2026-12-09T07:32:55.758190+07:00",
   "checked": 12,
   "failures": [],
   "results": [
@@ -110,10 +110,6 @@
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "BACH",
-    "status": "ERROR: TypeError"
-   },
-   {
     "ticker": "BBCA",
     "status": "ERROR: TypeError"
    },
@@ -126,15 +122,19 @@
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "GZCO",
+    "ticker": "HUMI",
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "PBRX",
+    "ticker": "JKON",
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "PBSA",
+    "ticker": "PMUI",
+    "status": "ERROR: TypeError"
+   },
+   {
+    "ticker": "SOCI",
     "status": "ERROR: TypeError"
    },
    {
@@ -142,7 +142,7 @@
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "YPAS",
+    "ticker": "TMAS",
     "status": "ERROR: TypeError"
    }
   ],
@@ -155,58 +155,58 @@
   "spotCheckSample": [
    {
     "ticker": "ANTM",
-    "date": "2026-12-07",
-    "close": 2800.0,
-    "volume": 41559300.0,
+    "date": "2026-12-08",
+    "close": 2760.0,
+    "volume": 34577700.0,
     "source": "yfinance"
    },
    {
     "ticker": "ASII",
-    "date": "2026-12-07",
-    "close": 5650.0,
-    "volume": 45281700.0,
+    "date": "2026-12-08",
+    "close": 5675.0,
+    "volume": 14280900.0,
     "source": "yfinance"
    },
    {
     "ticker": "BBCA",
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "close": 6050.0,
-    "volume": 80208700.0,
+    "volume": 75718900.0,
     "source": "yfinance"
    },
    {
     "ticker": "BBRI",
-    "date": "2026-12-07",
-    "close": 3080.0,
-    "volume": 106805900.0,
+    "date": "2026-12-08",
+    "close": 3020.0,
+    "volume": 142294200.0,
     "source": "yfinance"
    },
    {
     "ticker": "TLKM",
-    "date": "2026-12-07",
-    "close": 2080.0,
-    "volume": 62511000.0,
+    "date": "2026-12-08",
+    "close": 2110.0,
+    "volume": 103377800.0,
     "source": "yfinance"
    },
    {
-    "ticker": "AALI",
-    "date": "2026-12-07",
-    "close": 9625.0,
+    "ticker": "ASGR",
+    "date": "2026-12-08",
+    "close": 2250.0,
     "volume": null,
     "source": "yfinance"
    },
    {
-    "ticker": "BSSR",
-    "date": "2026-12-07",
-    "close": 4950.0,
+    "ticker": "NANO",
+    "date": "2026-12-08",
+    "close": 22.0,
     "volume": null,
     "source": "yfinance"
    }
   ],
   "forwardOutcomes": {
-   "total": 634,
-   "decided": 481,
-   "targetFirst": 149,
+   "total": 636,
+   "decided": 484,
+   "targetFirst": 150,
    "hitRate": 0.31
   }
  },
@@ -215,50 +215,50 @@
   "tickers": [
    {
     "ticker": "ANTM",
-    "date": "2026-12-07",
-    "close": 2800.0,
-    "volume": 41559300.0,
+    "date": "2026-12-08",
+    "close": 2760.0,
+    "volume": 34577700.0,
     "source": "yfinance"
    },
    {
     "ticker": "ASII",
-    "date": "2026-12-07",
-    "close": 5650.0,
-    "volume": 45281700.0,
+    "date": "2026-12-08",
+    "close": 5675.0,
+    "volume": 14280900.0,
     "source": "yfinance"
    },
    {
     "ticker": "BBCA",
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "close": 6050.0,
-    "volume": 80208700.0,
+    "volume": 75718900.0,
     "source": "yfinance"
    },
    {
     "ticker": "BBRI",
-    "date": "2026-12-07",
-    "close": 3080.0,
-    "volume": 106805900.0,
+    "date": "2026-12-08",
+    "close": 3020.0,
+    "volume": 142294200.0,
     "source": "yfinance"
    },
    {
     "ticker": "TLKM",
-    "date": "2026-12-07",
-    "close": 2080.0,
-    "volume": 62511000.0,
+    "date": "2026-12-08",
+    "close": 2110.0,
+    "volume": 103377800.0,
     "source": "yfinance"
    },
    {
-    "ticker": "AALI",
-    "date": "2026-12-07",
-    "close": 9625.0,
+    "ticker": "ASGR",
+    "date": "2026-12-08",
+    "close": 2250.0,
     "volume": null,
     "source": "yfinance"
    },
    {
-    "ticker": "BSSR",
-    "date": "2026-12-07",
-    "close": 4950.0,
+    "ticker": "NANO",
+    "date": "2026-12-08",
+    "close": 22.0,
     "volume": null,
     "source": "yfinance"
    }

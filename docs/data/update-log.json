@@ -589,16 +589,16 @@
       "message": "Dataset already published; last successful snapshot preserved."
     },
     {
-      "timestamp": "2026-12-09T04:35:05.621355+07:00",
+      "timestamp": "2026-12-09T06:04:32.274319+07:00",
       "marketDate": "2026-12-08",
       "status": "STARTED",
       "message": "Daily update pipeline started."
     },
     {
-      "timestamp": "2026-12-09T06:01:24.928001+07:00",
+      "timestamp": "2026-12-09T07:30:59.523592+07:00",
       "marketDate": "2026-12-08",
-      "status": "FAILED",
-      "message": "RuntimeError: Archive validation failed: 2026-12-08 was not added to manifest.json."
+      "status": "SUCCESS",
+      "message": "Created and validated a new dated snapshot."
     }
   ]
 }

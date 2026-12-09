@@ -1,0 +1,211 @@
+{
+ "schemaVersion": 1,
+ "marketDate": "2026-12-08",
+ "generatedAt": "2026-12-09T07:33:05.478912+07:00",
+ "config": {
+  "minMedianValueTraded": 1000000000,
+  "minScore": 55,
+  "cvdLookback": 20,
+  "divergenceLookback": 30,
+  "sweepLookback": 20,
+  "recentIpoMaxBars": 90,
+  "weights": {
+   "location": 25,
+   "structure": 25,
+   "orderflow": 25,
+   "ownership": 15,
+   "liquidity": 10
+  }
+ },
+ "methodology": "CVD is approximated from candle structure + volume (labelled 'approx.'); KSEI is monthly-lagged context; outputs are screening analytics, not trade advice.",
+ "count": 2,
+ "setups": [
+  {
+   "ticker": "ASGR",
+   "name": "Astra Graphia Tbk.",
+   "sector": "Others",
+   "close": 2250.0,
+   "score": 65,
+   "components": {
+    "location": 15,
+    "structure": 20,
+    "orderflow": 20,
+    "ownership": 0,
+    "liquidity": 10
+   },
+   "entryZone": 2232,
+   "invalidation": 2187.9,
+   "target": 2445,
+   "medianValueTraded20": 6998730000,
+   "rvol": 0.4733845519211158,
+   "isRecentIpo": false,
+   "kseiFootprint": {
+    "available": true,
+    "asOf": "2026-08-31",
+    "netDeltaPP": 0.0,
+    "accumulation": false,
+    "changes": []
+   },
+   "cvdSpark": [
+    33644236,
+    32675022,
+    33853355,
+    33048670,
+    30978241,
+    31210321,
+    31946841,
+    33987841,
+    32710621,
+    32528801,
+    31892872,
+    31443472,
+    30905772,
+    31610372,
+    31991972,
+    35080857,
+    34839637,
+    32095037,
+    32609557,
+    40867657,
+    31671074,
+    27973463,
+    31667663,
+    45698663,
+    45698663,
+    51393103,
+    47419303,
+    46603569,
+    44668369,
+    43538019
+   ],
+   "dataSource": "yfinance",
+   "why": "basing at 20-day low band; failed breakdown: low swept and reclaimed; CVD(approx.) bullish divergence at lows",
+   "history": {
+    "signals": 12,
+    "hitRate": 0.33,
+    "note": "price-only core signal history for this ticker; small sample"
+   },
+   "tradingView": "https://www.tradingview.com/chart/?symbol=IDX%3AASGR"
+  },
+  {
+   "ticker": "NANO",
+   "name": "Nanotech Indonesia Global Tbk.",
+   "sector": "Others",
+   "close": 22.0,
+   "score": 65,
+   "components": {
+    "location": 15,
+    "structure": 25,
+    "orderflow": 20,
+    "ownership": 0,
+    "liquidity": 5
+   },
+   "entryZone": 21,
+   "invalidation": 20.58,
+   "target": 24,
+   "medianValueTraded20": 1154270000,
+   "rvol": 1.471112352816491,
+   "isRecentIpo": false,
+   "kseiFootprint": {
+    "available": true,
+    "asOf": "2026-08-31",
+    "netDeltaPP": 0.0,
+    "accumulation": false,
+    "changes": []
+   },
+   "cvdSpark": [
+    2652435280,
+    2593523480,
+    2422852480,
+    2577267430,
+    2384747530,
+    2426573364,
+    2512224964,
+    2497028597,
+    2497028597,
+    2497028597,
+    2509281130,
+    2509281130,
+    2533651464,
+    2504422497,
+    2504422497,
+    2504422497,
+    2492422197,
+    2481002697,
+    2578503797,
+    2716756097,
+    2716756097,
+    2677122597,
+    2680536997,
+    2680536997,
+    2680536997,
+    2647291497,
+    2610882097,
+    2637630797,
+    2656399297,
+    2579153497
+   ],
+   "dataSource": "yfinance",
+   "why": "basing at 20-day low band; bullish CHoCH (Internal Bullish CHoCH); CVD(approx.) bullish divergence at lows",
+   "history": {
+    "signals": 18,
+    "hitRate": 0.83,
+    "note": "price-only core signal history for this ticker; small sample"
+   },
+   "tradingView": "https://www.tradingview.com/chart/?symbol=IDX%3ANANO"
+  }
+ ],
+ "quarantined": [
+  {
+   "ticker": "BNBR",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2026-05-13->2026-05-18 (175.0->111.68468475341797)"
+   ]
+  },
+  {
+   "ticker": "COCO",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2026-06-26->2026-06-29 (170.0->83.19244384765625)"
+   ]
+  },
+  {
+   "ticker": "FORU",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2026-09-11->2026-09-14 (3720.0->238.4088592529297)"
+   ]
+  },
+  {
+   "ticker": "INET",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2025-12-24->2025-12-29 (750.0->454.43414306640625)"
+   ]
+  },
+  {
+   "ticker": "MKNT",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2026-10-16->2026-10-19 (1.0->2.0)",
+    "move beyond ARA/ARB bound 2026-10-19->2026-10-20 (2.0->3.0)"
+   ]
+  },
+  {
+   "ticker": "PACK",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2026-01-09->2026-01-12 (3280.0->272.0)"
+   ]
+  },
+  {
+   "ticker": "PPGL",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2026-10-23->2026-10-26 (468.0->280.79998779296875)"
+   ]
+  }
+ ],
+ "scanned": 918
+}
