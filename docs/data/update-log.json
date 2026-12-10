@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "timestamp": "2026-11-05T06:10:19.223695+07:00",
-      "marketDate": "2026-11-04",
-      "status": "SUCCESS",
-      "message": "Created and validated a new dated snapshot."
-    },
-    {
       "timestamp": "2026-11-06T01:51:54.880510+07:00",
       "marketDate": "2026-11-05",
       "status": "STARTED",
@@ -596,6 +590,12 @@
     },
     {
       "timestamp": "2026-12-10T10:47:49.662877+07:00",
+      "marketDate": "2026-12-09",
+      "status": "NO_CHANGE",
+      "message": "Dataset already published; last successful snapshot preserved."
+    },
+    {
+      "timestamp": "2026-12-10T12:09:43.411152+07:00",
       "marketDate": "2026-12-09",
       "status": "NO_CHANGE",
       "message": "Dataset already published; last successful snapshot preserved."
