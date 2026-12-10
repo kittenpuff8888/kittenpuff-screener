@@ -1,27 +1,7 @@
 {
  "schemaVersion": 1,
- "asOf": "2026-12-08",
+ "asOf": "2026-12-09",
  "entries": [
-  {
-   "date": "2026-10-22",
-   "ticker": "BSSR",
-   "score": 80,
-   "close": 5200.0,
-   "target": 5741,
-   "invalidation": 4943,
-   "outcome": "undecided",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-22",
-   "ticker": "BUKA",
-   "score": 80,
-   "close": 109.0,
-   "target": 115,
-   "invalidation": 107,
-   "outcome": "invalidated",
-   "barsObserved": 5
-  },
   {
    "date": "2026-10-22",
    "ticker": "DMAS",
@@ -1939,8 +1919,8 @@
    "close": 92.0,
    "target": 128,
    "invalidation": 75,
-   "outcome": "open",
-   "barsObserved": 4
+   "outcome": "undecided",
+   "barsObserved": 5
   },
   {
    "date": "2026-12-02",
@@ -1950,7 +1930,7 @@
    "target": 4965,
    "invalidation": 4732.2,
    "outcome": "target",
-   "barsObserved": 4
+   "barsObserved": 5
   },
   {
    "date": "2026-12-02",
@@ -1959,8 +1939,8 @@
    "close": 336.0,
    "target": 467,
    "invalidation": 328,
-   "outcome": "open",
-   "barsObserved": 4
+   "outcome": "invalidated",
+   "barsObserved": 5
   },
   {
    "date": "2026-12-04",
@@ -1970,7 +1950,7 @@
    "target": 9968,
    "invalidation": 9454,
    "outcome": "invalidated",
-   "barsObserved": 2
+   "barsObserved": 3
   },
   {
    "date": "2026-12-04",
@@ -1980,7 +1960,7 @@
    "target": 467,
    "invalidation": 355,
    "outcome": "invalidated",
-   "barsObserved": 2
+   "barsObserved": 3
   },
   {
    "date": "2026-12-07",
@@ -1990,7 +1970,7 @@
    "target": 9968,
    "invalidation": 9467,
    "outcome": "invalidated",
-   "barsObserved": 1
+   "barsObserved": 2
   },
   {
    "date": "2026-12-07",
@@ -2000,14 +1980,34 @@
    "target": 4965,
    "invalidation": 4684.4,
    "outcome": "target",
+   "barsObserved": 2
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "ASGR",
+   "score": 65,
+   "close": 2250.0,
+   "target": 2445,
+   "invalidation": 2187.9,
+   "outcome": "open",
+   "barsObserved": 1
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "NANO",
+   "score": 65,
+   "close": 22.0,
+   "target": 24,
+   "invalidation": 20.58,
+   "outcome": "open",
    "barsObserved": 1
   }
  ],
  "summary": {
-  "total": 636,
-  "decided": 484,
+  "total": 638,
+  "decided": 485,
   "targetFirst": 150,
-  "hitRate": 0.31
+  "hitRate": 0.309
  },
  "note": "Forward outcomes of published setups (5 bars). Small samples early on; analytics, not advice."
 }

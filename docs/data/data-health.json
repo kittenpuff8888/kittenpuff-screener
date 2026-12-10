@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-09T09:14:39.662452+07:00",
- "marketDate": "2026-12-08",
+ "generatedAt": "2026-12-10T08:51:55.635495+07:00",
+ "marketDate": "2026-12-09",
  "universe": {
-  "size": 918,
+  "size": 917,
   "source": "KSEI workbook roster",
   "liveIdxRosterDiff": {
    "rosterSource": "data_sources/idx-listed.json (IDX Daftar Saham (data_sources/ksei-data-source.xlsx, TICKER LIST))",
@@ -15,33 +15,9 @@
    "delistedCount": 0
   },
   "liveIdxRosterDiffReason": "IDX roster diff not yet computed this run",
-  "auditedAt": "2026-12-09T09:14:29.978112+07:00"
+  "auditedAt": "2026-12-10T08:51:48.062343+07:00"
  },
  "runLog": [
-  {
-   "timestamp": "2026-12-05T07:03:01.897315+07:00",
-   "marketDate": "2026-12-04",
-   "status": "SUCCESS",
-   "message": "Created and validated a new dated snapshot."
-  },
-  {
-   "timestamp": "2026-12-08T07:42:37.899829+07:00",
-   "marketDate": "2026-12-07",
-   "status": "STARTED",
-   "message": "Daily update pipeline started."
-  },
-  {
-   "timestamp": "2026-12-08T09:00:36.453118+07:00",
-   "marketDate": "2026-12-07",
-   "status": "SUCCESS",
-   "message": "Created and validated a new dated snapshot."
-  },
-  {
-   "timestamp": "2026-12-08T09:40:26.840127+07:00",
-   "marketDate": "2026-12-07",
-   "status": "NO_CHANGE",
-   "message": "Dataset already published; last successful snapshot preserved."
-  },
   {
    "timestamp": "2026-12-08T10:42:11.917644+07:00",
    "marketDate": "2026-12-07",
@@ -49,13 +25,13 @@
    "message": "Dataset already published; last successful snapshot preserved."
   },
   {
-   "timestamp": "2026-12-09T04:35:05.621355+07:00",
+   "timestamp": "2026-12-09T06:04:32.274319+07:00",
    "marketDate": "2026-12-08",
    "status": "STARTED",
    "message": "Daily update pipeline started."
   },
   {
-   "timestamp": "2026-12-09T06:01:24.928001+07:00",
+   "timestamp": "2026-12-09T07:30:59.523592+07:00",
    "marketDate": "2026-12-08",
    "status": "FAILED",
    "message": "RuntimeError: Archive validation failed: 2026-12-08 was not added to manifest.json."
@@ -77,6 +53,18 @@
    "marketDate": "2026-12-08",
    "status": "NO_CHANGE",
    "message": "Dataset already published; last successful snapshot preserved."
+  },
+  {
+   "timestamp": "2026-12-10T07:22:24.952471+07:00",
+   "marketDate": "2026-12-09",
+   "status": "STARTED",
+   "message": "Daily update pipeline started."
+  },
+  {
+   "timestamp": "2026-12-10T08:50:44.492268+07:00",
+   "marketDate": "2026-12-09",
+   "status": "SUCCESS",
+   "message": "Created and validated a new dated snapshot."
   }
  ],
  "qaSummary": {
@@ -87,9 +75,9 @@
  },
  "processingSummary": {
   "totalScanned": 962,
-  "ok": 908,
+  "ok": 907,
   "partial": 10,
-  "noData": 44
+  "noData": 45
  },
  "ksei": {
   "snapshots": [
@@ -105,10 +93,14 @@
  "parity": {
   "status": "OK",
   "method": "Dual-source agreement (cached vs fresh yfinance; Investing.com adapter available in rebuild_backend/providers). True TradingView data needs a paid feed.",
-  "lastChecked": "2026-12-09T09:14:33.255821+07:00",
+  "lastChecked": "2026-12-10T08:51:50.075085+07:00",
   "checked": 12,
   "failures": [],
   "results": [
+   {
+    "ticker": "ABDA",
+    "status": "ERROR: TypeError"
+   },
    {
     "ticker": "ANTM",
     "status": "ERROR: TypeError"
@@ -130,11 +122,15 @@
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "HUMI",
+    "ticker": "CTTH",
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "JKON",
+    "ticker": "DMMX",
+    "status": "ERROR: TypeError"
+   },
+   {
+    "ticker": "GUNA",
     "status": "ERROR: TypeError"
    },
    {
@@ -142,19 +138,11 @@
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "PMUI",
-    "status": "ERROR: TypeError"
-   },
-   {
-    "ticker": "SOCI",
+    "ticker": "SRSN",
     "status": "ERROR: TypeError"
    },
    {
     "ticker": "TLKM",
-    "status": "ERROR: TypeError"
-   },
-   {
-    "ticker": "TMAS",
     "status": "ERROR: TypeError"
    }
   ],
@@ -162,64 +150,64 @@
  },
  "setups": {
   "count": 2,
-  "scanned": 918,
+  "scanned": 917,
   "quarantined": 7,
   "spotCheckSample": [
    {
     "ticker": "ANTM",
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "close": 2760.0,
-    "volume": 34577700.0,
+    "volume": 31105400.0,
     "source": "yfinance"
    },
    {
     "ticker": "ASII",
-    "date": "2026-12-08",
-    "close": 5675.0,
-    "volume": 14280900.0,
+    "date": "2026-12-09",
+    "close": 5575.0,
+    "volume": 29851700.0,
     "source": "yfinance"
    },
    {
     "ticker": "BBCA",
-    "date": "2026-12-08",
-    "close": 6050.0,
-    "volume": 75718900.0,
+    "date": "2026-12-09",
+    "close": 5875.0,
+    "volume": 100114000.0,
     "source": "yfinance"
    },
    {
     "ticker": "BBRI",
-    "date": "2026-12-08",
-    "close": 3020.0,
-    "volume": 142294200.0,
+    "date": "2026-12-09",
+    "close": 3000.0,
+    "volume": 126066700.0,
     "source": "yfinance"
    },
    {
     "ticker": "TLKM",
-    "date": "2026-12-08",
-    "close": 2110.0,
-    "volume": 103377800.0,
+    "date": "2026-12-09",
+    "close": 2090.0,
+    "volume": 108891300.0,
     "source": "yfinance"
    },
    {
-    "ticker": "ASGR",
-    "date": "2026-12-08",
-    "close": 2250.0,
+    "ticker": "CPIN",
+    "date": "2026-12-09",
+    "close": 2280.0,
     "volume": null,
     "source": "yfinance"
    },
    {
     "ticker": "NANO",
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "close": 22.0,
     "volume": null,
     "source": "yfinance"
    }
   ],
   "forwardOutcomes": {
-   "total": 636,
-   "decided": 484,
+   "total": 638,
+   "decided": 485,
    "targetFirst": 150,
-   "hitRate": 0.31
+   "hitRate": 0.309
   }
  },
  "manualSpotCheck": {
@@ -227,49 +215,49 @@
   "tickers": [
    {
     "ticker": "ANTM",
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "close": 2760.0,
-    "volume": 34577700.0,
+    "volume": 31105400.0,
     "source": "yfinance"
    },
    {
     "ticker": "ASII",
-    "date": "2026-12-08",
-    "close": 5675.0,
-    "volume": 14280900.0,
+    "date": "2026-12-09",
+    "close": 5575.0,
+    "volume": 29851700.0,
     "source": "yfinance"
    },
    {
     "ticker": "BBCA",
-    "date": "2026-12-08",
-    "close": 6050.0,
-    "volume": 75718900.0,
+    "date": "2026-12-09",
+    "close": 5875.0,
+    "volume": 100114000.0,
     "source": "yfinance"
    },
    {
     "ticker": "BBRI",
-    "date": "2026-12-08",
-    "close": 3020.0,
-    "volume": 142294200.0,
+    "date": "2026-12-09",
+    "close": 3000.0,
+    "volume": 126066700.0,
     "source": "yfinance"
    },
    {
     "ticker": "TLKM",
-    "date": "2026-12-08",
-    "close": 2110.0,
-    "volume": 103377800.0,
+    "date": "2026-12-09",
+    "close": 2090.0,
+    "volume": 108891300.0,
     "source": "yfinance"
    },
    {
-    "ticker": "ASGR",
-    "date": "2026-12-08",
-    "close": 2250.0,
+    "ticker": "CPIN",
+    "date": "2026-12-09",
+    "close": 2280.0,
     "volume": null,
     "source": "yfinance"
    },
    {
     "ticker": "NANO",
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "close": 22.0,
     "volume": null,
     "source": "yfinance"
