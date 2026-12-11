@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-11T12:46:19.758345+07:00",
+ "generatedAt": "2026-12-11T13:16:43.669967+07:00",
  "marketDate": "2026-12-10",
  "universe": {
   "size": 917,
@@ -15,15 +15,9 @@
    "delistedCount": 0
   },
   "liveIdxRosterDiffReason": "IDX roster diff not yet computed this run",
-  "auditedAt": "2026-12-11T12:46:09.342239+07:00"
+  "auditedAt": "2026-12-11T13:16:35.832735+07:00"
  },
  "runLog": [
-  {
-   "timestamp": "2026-12-09T09:07:08.679721+07:00",
-   "marketDate": "2026-12-08",
-   "status": "SUCCESS",
-   "message": "Created and validated a new dated snapshot."
-  },
   {
    "timestamp": "2026-12-09T09:13:22.172011+07:00",
    "marketDate": "2026-12-08",
@@ -65,6 +59,12 @@
    "marketDate": "2026-12-10",
    "status": "SUCCESS",
    "message": "Created and validated a new dated snapshot."
+  },
+  {
+   "timestamp": "2026-12-11T13:15:38.778988+07:00",
+   "marketDate": "2026-12-10",
+   "status": "NO_CHANGE",
+   "message": "Dataset already published; last successful snapshot preserved."
   }
  ],
  "qaSummary": {
@@ -93,7 +93,7 @@
  "parity": {
   "status": "OK",
   "method": "Dual-source agreement (cached vs fresh yfinance; Investing.com adapter available in rebuild_backend/providers). True TradingView data needs a paid feed.",
-  "lastChecked": "2026-12-11T12:46:11.867138+07:00",
+  "lastChecked": "2026-12-11T13:16:38.032632+07:00",
   "checked": 12,
   "failures": [],
   "results": [
@@ -114,6 +114,10 @@
     "status": "ERROR: TypeError"
    },
    {
+    "ticker": "CBDK",
+    "status": "ERROR: TypeError"
+   },
+   {
     "ticker": "CPIN",
     "status": "ERROR: TypeError"
    },
@@ -123,10 +127,6 @@
    },
    {
     "ticker": "KSIX",
-    "status": "ERROR: TypeError"
-   },
-   {
-    "ticker": "NANO",
     "status": "ERROR: TypeError"
    },
    {
