@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "timestamp": "2026-11-06T04:34:30.015374+07:00",
-      "marketDate": "2026-11-05",
-      "status": "NO_DATA",
-      "message": "No valid IDX session was available for 2026-11-05; latest observed OHLCV date was 2026-11-04. The last successful snapshot was preserved."
-    },
-    {
       "timestamp": "2026-11-07T01:29:53.956980+07:00",
       "marketDate": "2026-11-06",
       "status": "STARTED",
@@ -596,6 +590,12 @@
     },
     {
       "timestamp": "2026-12-11T13:15:38.778988+07:00",
+      "marketDate": "2026-12-10",
+      "status": "NO_CHANGE",
+      "message": "Dataset already published; last successful snapshot preserved."
+    },
+    {
+      "timestamp": "2026-12-11T14:13:57.589307+07:00",
       "marketDate": "2026-12-10",
       "status": "NO_CHANGE",
       "message": "Dataset already published; last successful snapshot preserved."
