@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-11T11:20:36.658217+07:00",
+ "generatedAt": "2026-12-11T12:46:19.758345+07:00",
  "marketDate": "2026-12-10",
  "universe": {
   "size": 917,
@@ -15,7 +15,7 @@
    "delistedCount": 0
   },
   "liveIdxRosterDiffReason": "IDX roster diff not yet computed this run",
-  "auditedAt": "2026-12-11T11:20:24.983508+07:00"
+  "auditedAt": "2026-12-11T12:46:09.342239+07:00"
  },
  "runLog": [
   {
@@ -55,13 +55,13 @@
    "message": "Dataset already published; last successful snapshot preserved."
   },
   {
-   "timestamp": "2026-12-11T09:54:07.053800+07:00",
+   "timestamp": "2026-12-11T11:24:39.887067+07:00",
    "marketDate": "2026-12-10",
    "status": "STARTED",
    "message": "Daily update pipeline started."
   },
   {
-   "timestamp": "2026-12-11T11:18:31.566243+07:00",
+   "timestamp": "2026-12-11T12:44:31.087986+07:00",
    "marketDate": "2026-12-10",
    "status": "SUCCESS",
    "message": "Created and validated a new dated snapshot."
@@ -93,7 +93,7 @@
  "parity": {
   "status": "OK",
   "method": "Dual-source agreement (cached vs fresh yfinance; Investing.com adapter available in rebuild_backend/providers). True TradingView data needs a paid feed.",
-  "lastChecked": "2026-12-11T11:20:26.660771+07:00",
+  "lastChecked": "2026-12-11T12:46:11.867138+07:00",
   "checked": 12,
   "failures": [],
   "results": [

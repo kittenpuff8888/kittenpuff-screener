@@ -589,13 +589,13 @@
       "message": "Dataset already published; last successful snapshot preserved."
     },
     {
-      "timestamp": "2026-12-11T09:54:07.053800+07:00",
+      "timestamp": "2026-12-11T11:24:39.887067+07:00",
       "marketDate": "2026-12-10",
       "status": "STARTED",
       "message": "Daily update pipeline started."
     },
     {
-      "timestamp": "2026-12-11T11:18:31.566243+07:00",
+      "timestamp": "2026-12-11T12:44:31.087986+07:00",
       "marketDate": "2026-12-10",
       "status": "SUCCESS",
       "message": "Created and validated a new dated snapshot."
