@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-12T13:16:34.530317+07:00",
+ "generatedAt": "2026-12-12T14:13:01.815267+07:00",
  "marketDate": "2026-12-11",
  "universe": {
   "size": 917,
@@ -15,15 +15,9 @@
    "delistedCount": 0
   },
   "liveIdxRosterDiffReason": "IDX roster diff not yet computed this run",
-  "auditedAt": "2026-12-12T13:16:22.565359+07:00"
+  "auditedAt": "2026-12-12T14:12:51.129322+07:00"
  },
  "runLog": [
-  {
-   "timestamp": "2026-12-10T12:09:43.411152+07:00",
-   "marketDate": "2026-12-09",
-   "status": "NO_CHANGE",
-   "message": "Dataset already published; last successful snapshot preserved."
-  },
   {
    "timestamp": "2026-12-11T11:24:39.887067+07:00",
    "marketDate": "2026-12-10",
@@ -65,6 +59,12 @@
    "marketDate": "2026-12-11",
    "status": "NO_CHANGE",
    "message": "Dataset already published; last successful snapshot preserved."
+  },
+  {
+   "timestamp": "2026-12-12T14:11:07.821558+07:00",
+   "marketDate": "2026-12-11",
+   "status": "NO_CHANGE",
+   "message": "Dataset already published; last successful snapshot preserved."
   }
  ],
  "qaSummary": {
@@ -93,7 +93,7 @@
  "parity": {
   "status": "OK",
   "method": "Dual-source agreement (cached vs fresh yfinance; Investing.com adapter available in rebuild_backend/providers). True TradingView data needs a paid feed.",
-  "lastChecked": "2026-12-12T13:16:26.309878+07:00",
+  "lastChecked": "2026-12-12T14:12:53.203643+07:00",
   "checked": 11,
   "failures": [],
   "results": [
