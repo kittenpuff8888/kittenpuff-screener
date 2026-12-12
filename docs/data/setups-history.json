@@ -1,27 +1,7 @@
 {
  "schemaVersion": 1,
- "asOf": "2026-12-10",
+ "asOf": "2026-12-11",
  "entries": [
-  {
-   "date": "2026-10-22",
-   "ticker": "ITMG",
-   "score": 80,
-   "close": 25300.0,
-   "target": 27175,
-   "invalidation": 24352,
-   "outcome": "undecided",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-22",
-   "ticker": "MARK",
-   "score": 80,
-   "close": 1140.0,
-   "target": 1200,
-   "invalidation": 1115,
-   "outcome": "invalidated",
-   "barsObserved": 5
-  },
   {
    "date": "2026-10-22",
    "ticker": "PGEO",
@@ -1930,7 +1910,7 @@
    "target": 9968,
    "invalidation": 9454,
    "outcome": "invalidated",
-   "barsObserved": 4
+   "barsObserved": 5
   },
   {
    "date": "2026-12-04",
@@ -1940,7 +1920,7 @@
    "target": 467,
    "invalidation": 355,
    "outcome": "invalidated",
-   "barsObserved": 4
+   "barsObserved": 5
   },
   {
    "date": "2026-12-07",
@@ -1950,7 +1930,7 @@
    "target": 9968,
    "invalidation": 9467,
    "outcome": "invalidated",
-   "barsObserved": 3
+   "barsObserved": 4
   },
   {
    "date": "2026-12-07",
@@ -1960,7 +1940,7 @@
    "target": 4965,
    "invalidation": 4684.4,
    "outcome": "target",
-   "barsObserved": 3
+   "barsObserved": 4
   },
   {
    "date": "2026-12-08",
@@ -1970,7 +1950,7 @@
    "target": 2445,
    "invalidation": 2187.9,
    "outcome": "open",
-   "barsObserved": 2
+   "barsObserved": 3
   },
   {
    "date": "2026-12-08",
@@ -1980,7 +1960,7 @@
    "target": 24,
    "invalidation": 20.58,
    "outcome": "invalidated",
-   "barsObserved": 2
+   "barsObserved": 3
   },
   {
    "date": "2026-12-09",
@@ -1990,7 +1970,7 @@
    "target": 2385,
    "invalidation": 2227.5,
    "outcome": "open",
-   "barsObserved": 1
+   "barsObserved": 2
   },
   {
    "date": "2026-12-09",
@@ -2000,11 +1980,31 @@
    "target": 24,
    "invalidation": 20.79,
    "outcome": "invalidated",
+   "barsObserved": 2
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "CPIN",
+   "score": 65,
+   "close": 2280.0,
+   "target": 2385,
+   "invalidation": 2227.5,
+   "outcome": "open",
+   "barsObserved": 1
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "CBDK",
+   "score": 60,
+   "close": 2290.0,
+   "target": 2550,
+   "invalidation": 2197.8,
+   "outcome": "open",
    "barsObserved": 1
   }
  ],
  "summary": {
-  "total": 640,
+  "total": 642,
   "decided": 487,
   "targetFirst": 150,
   "hitRate": 0.308
