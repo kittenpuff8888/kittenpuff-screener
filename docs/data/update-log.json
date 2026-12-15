@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "timestamp": "2026-11-10T07:19:15.943416+07:00",
-      "marketDate": "2026-11-09",
-      "status": "SUCCESS",
-      "message": "Created and validated a new dated snapshot."
-    },
-    {
-      "timestamp": "2026-11-10T07:24:08.667538+07:00",
-      "marketDate": "2026-11-09",
-      "status": "NO_CHANGE",
-      "message": "Dataset already published; last successful snapshot preserved."
-    },
-    {
       "timestamp": "2026-11-11T00:17:27.739224+07:00",
       "marketDate": "2026-11-10",
       "status": "STARTED",
@@ -599,6 +587,18 @@
       "marketDate": "2026-12-14",
       "status": "NO_CHANGE",
       "message": "Dataset already published; last successful snapshot preserved."
+    },
+    {
+      "timestamp": "2026-12-15T17:23:22.508363+07:00",
+      "marketDate": "2026-12-15",
+      "status": "STARTED",
+      "message": "Daily update pipeline started."
+    },
+    {
+      "timestamp": "2026-12-15T18:47:17.447889+07:00",
+      "marketDate": "2026-12-15",
+      "status": "FAILED",
+      "message": "CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/kittenpuff-screener/kittenpuff-screener/scripts/validate_data.py']' returned non-zero exit status 1."
     }
   ]
 }
