@@ -1,17 +1,7 @@
 {
  "schemaVersion": 1,
- "asOf": "2026-12-11",
+ "asOf": "2026-12-14",
  "entries": [
-  {
-   "date": "2026-10-22",
-   "ticker": "PGEO",
-   "score": 80,
-   "close": 1005.0,
-   "target": 1081,
-   "invalidation": 987,
-   "outcome": "invalidated",
-   "barsObserved": 5
-  },
   {
    "date": "2026-10-22",
    "ticker": "PWON",
@@ -1930,7 +1920,7 @@
    "target": 9968,
    "invalidation": 9467,
    "outcome": "invalidated",
-   "barsObserved": 4
+   "barsObserved": 5
   },
   {
    "date": "2026-12-07",
@@ -1940,7 +1930,7 @@
    "target": 4965,
    "invalidation": 4684.4,
    "outcome": "target",
-   "barsObserved": 4
+   "barsObserved": 5
   },
   {
    "date": "2026-12-08",
@@ -1950,7 +1940,7 @@
    "target": 2445,
    "invalidation": 2187.9,
    "outcome": "open",
-   "barsObserved": 3
+   "barsObserved": 4
   },
   {
    "date": "2026-12-08",
@@ -1960,7 +1950,7 @@
    "target": 24,
    "invalidation": 20.58,
    "outcome": "invalidated",
-   "barsObserved": 3
+   "barsObserved": 4
   },
   {
    "date": "2026-12-09",
@@ -1969,8 +1959,8 @@
    "close": 2280.0,
    "target": 2385,
    "invalidation": 2227.5,
-   "outcome": "open",
-   "barsObserved": 2
+   "outcome": "invalidated",
+   "barsObserved": 3
   },
   {
    "date": "2026-12-09",
@@ -1980,7 +1970,7 @@
    "target": 24,
    "invalidation": 20.79,
    "outcome": "invalidated",
-   "barsObserved": 2
+   "barsObserved": 3
   },
   {
    "date": "2026-12-10",
@@ -1989,8 +1979,8 @@
    "close": 2280.0,
    "target": 2385,
    "invalidation": 2227.5,
-   "outcome": "open",
-   "barsObserved": 1
+   "outcome": "invalidated",
+   "barsObserved": 2
   },
   {
    "date": "2026-12-10",
@@ -2000,14 +1990,24 @@
    "target": 2550,
    "invalidation": 2197.8,
    "outcome": "open",
+   "barsObserved": 2
+  },
+  {
+   "date": "2026-12-11",
+   "ticker": "PGEO",
+   "score": 65,
+   "close": 850.0,
+   "target": 882,
+   "invalidation": 818.3,
+   "outcome": "open",
    "barsObserved": 1
   }
  ],
  "summary": {
-  "total": 642,
-  "decided": 487,
+  "total": 643,
+  "decided": 489,
   "targetFirst": 150,
-  "hitRate": 0.308
+  "hitRate": 0.307
  },
  "note": "Forward outcomes of published setups (5 bars). Small samples early on; analytics, not advice."
 }
