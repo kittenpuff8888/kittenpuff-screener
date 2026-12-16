@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "timestamp": "2026-11-11T00:17:27.739224+07:00",
-      "marketDate": "2026-11-10",
-      "status": "STARTED",
-      "message": "Daily update pipeline started."
-    },
-    {
       "timestamp": "2026-11-11T01:35:50.151098+07:00",
       "marketDate": "2026-11-10",
       "status": "NO_DATA",
@@ -599,6 +593,12 @@
       "marketDate": "2026-12-15",
       "status": "FAILED",
       "message": "CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/kittenpuff-screener/kittenpuff-screener/scripts/validate_data.py']' returned non-zero exit status 1."
+    },
+    {
+      "timestamp": "2026-12-16T11:33:58.579283+07:00",
+      "marketDate": "2026-12-15",
+      "status": "NO_DATA",
+      "message": "2026-12-15 session not yet published upstream (checked IHSG); skipping this attempt without running the full pipeline. Retried at the next scheduled slot."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T15:38:11.167313+07:00",
+ "generatedAt": "2026-12-16T11:35:04.377907+07:00",
  "marketDate": "2026-12-14",
  "universe": {
   "size": 917,
@@ -15,27 +15,9 @@
    "delistedCount": 0
   },
   "liveIdxRosterDiffReason": "IDX roster diff not yet computed this run",
-  "auditedAt": "2026-12-15T15:37:59.761305+07:00"
+  "auditedAt": "2026-12-16T11:34:54.787281+07:00"
  },
  "runLog": [
-  {
-   "timestamp": "2026-12-11T14:13:57.589307+07:00",
-   "marketDate": "2026-12-10",
-   "status": "NO_CHANGE",
-   "message": "Dataset already published; last successful snapshot preserved."
-  },
-  {
-   "timestamp": "2026-12-12T11:29:52.749649+07:00",
-   "marketDate": "2026-12-11",
-   "status": "STARTED",
-   "message": "Daily update pipeline started."
-  },
-  {
-   "timestamp": "2026-12-12T12:51:20.986722+07:00",
-   "marketDate": "2026-12-11",
-   "status": "SUCCESS",
-   "message": "Created and validated a new dated snapshot."
-  },
   {
    "timestamp": "2026-12-12T13:14:13.594126+07:00",
    "marketDate": "2026-12-11",
@@ -65,6 +47,24 @@
    "marketDate": "2026-12-14",
    "status": "NO_CHANGE",
    "message": "Dataset already published; last successful snapshot preserved."
+  },
+  {
+   "timestamp": "2026-12-15T17:23:22.508363+07:00",
+   "marketDate": "2026-12-15",
+   "status": "STARTED",
+   "message": "Daily update pipeline started."
+  },
+  {
+   "timestamp": "2026-12-15T18:47:17.447889+07:00",
+   "marketDate": "2026-12-15",
+   "status": "FAILED",
+   "message": "CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/kittenpuff-screener/kittenpuff-screener/scripts/validate_data.py']' returned non-zero exit status 1."
+  },
+  {
+   "timestamp": "2026-12-16T11:33:58.579283+07:00",
+   "marketDate": "2026-12-15",
+   "status": "NO_DATA",
+   "message": "2026-12-15 session not yet published upstream (checked IHSG); skipping this attempt without running the full pipeline. Retried at the next scheduled slot."
   }
  ],
  "qaSummary": {
@@ -93,10 +93,14 @@
  "parity": {
   "status": "OK",
   "method": "Dual-source agreement (cached vs fresh yfinance; Investing.com adapter available in rebuild_backend/providers). True TradingView data needs a paid feed.",
-  "lastChecked": "2026-12-15T15:38:03.130842+07:00",
+  "lastChecked": "2026-12-16T11:34:56.824361+07:00",
   "checked": 11,
   "failures": [],
   "results": [
+   {
+    "ticker": "ALTO",
+    "status": "ERROR: TypeError"
+   },
    {
     "ticker": "ANTM",
     "status": "ERROR: TypeError"
@@ -114,19 +118,15 @@
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "BSDE",
+    "ticker": "BKSL",
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "ESTI",
+    "ticker": "GTSI",
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "KSIX",
-    "status": "ERROR: TypeError"
-   },
-   {
-    "ticker": "PBID",
+    "ticker": "KBLV",
     "status": "ERROR: TypeError"
    },
    {
@@ -134,11 +134,11 @@
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "SPTO",
+    "ticker": "TLKM",
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "TLKM",
+    "ticker": "UNVR",
     "status": "ERROR: TypeError"
    }
   ],
