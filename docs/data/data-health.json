@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-16T11:35:04.377907+07:00",
+ "generatedAt": "2026-12-16T12:04:26.323340+07:00",
  "marketDate": "2026-12-14",
  "universe": {
   "size": 917,
@@ -15,15 +15,9 @@
    "delistedCount": 0
   },
   "liveIdxRosterDiffReason": "IDX roster diff not yet computed this run",
-  "auditedAt": "2026-12-16T11:34:54.787281+07:00"
+  "auditedAt": "2026-12-16T12:04:14.480909+07:00"
  },
  "runLog": [
-  {
-   "timestamp": "2026-12-12T13:14:13.594126+07:00",
-   "marketDate": "2026-12-11",
-   "status": "NO_CHANGE",
-   "message": "Dataset already published; last successful snapshot preserved."
-  },
   {
    "timestamp": "2026-12-12T14:11:07.821558+07:00",
    "marketDate": "2026-12-11",
@@ -65,6 +59,12 @@
    "marketDate": "2026-12-15",
    "status": "NO_DATA",
    "message": "2026-12-15 session not yet published upstream (checked IHSG); skipping this attempt without running the full pipeline. Retried at the next scheduled slot."
+  },
+  {
+   "timestamp": "2026-12-16T12:02:31.998416+07:00",
+   "marketDate": "2026-12-15",
+   "status": "NO_DATA",
+   "message": "2026-12-15 session not yet published upstream (checked IHSG); skipping this attempt without running the full pipeline. Retried at the next scheduled slot."
   }
  ],
  "qaSummary": {
@@ -93,7 +93,7 @@
  "parity": {
   "status": "OK",
   "method": "Dual-source agreement (cached vs fresh yfinance; Investing.com adapter available in rebuild_backend/providers). True TradingView data needs a paid feed.",
-  "lastChecked": "2026-12-16T11:34:56.824361+07:00",
+  "lastChecked": "2026-12-16T12:04:16.595169+07:00",
   "checked": 11,
   "failures": [],
   "results": [
