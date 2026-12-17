@@ -1,17 +1,7 @@
 {
  "schemaVersion": 1,
- "asOf": "2026-12-14",
+ "asOf": "2026-12-16",
  "entries": [
-  {
-   "date": "2026-10-22",
-   "ticker": "PWON",
-   "score": 80,
-   "close": 280.0,
-   "target": 304,
-   "invalidation": 273,
-   "outcome": "undecided",
-   "barsObserved": 5
-  },
   {
    "date": "2026-10-22",
    "ticker": "AADI",
@@ -1939,8 +1929,8 @@
    "close": 2250.0,
    "target": 2445,
    "invalidation": 2187.9,
-   "outcome": "open",
-   "barsObserved": 4
+   "outcome": "undecided",
+   "barsObserved": 5
   },
   {
    "date": "2026-12-08",
@@ -1950,7 +1940,7 @@
    "target": 24,
    "invalidation": 20.58,
    "outcome": "invalidated",
-   "barsObserved": 4
+   "barsObserved": 5
   },
   {
    "date": "2026-12-09",
@@ -1960,7 +1950,7 @@
    "target": 2385,
    "invalidation": 2227.5,
    "outcome": "invalidated",
-   "barsObserved": 3
+   "barsObserved": 5
   },
   {
    "date": "2026-12-09",
@@ -1970,7 +1960,7 @@
    "target": 24,
    "invalidation": 20.79,
    "outcome": "invalidated",
-   "barsObserved": 3
+   "barsObserved": 5
   },
   {
    "date": "2026-12-10",
@@ -1980,7 +1970,7 @@
    "target": 2385,
    "invalidation": 2227.5,
    "outcome": "invalidated",
-   "barsObserved": 2
+   "barsObserved": 4
   },
   {
    "date": "2026-12-10",
@@ -1989,8 +1979,8 @@
    "close": 2290.0,
    "target": 2550,
    "invalidation": 2197.8,
-   "outcome": "open",
-   "barsObserved": 2
+   "outcome": "invalidated",
+   "barsObserved": 4
   },
   {
    "date": "2026-12-11",
@@ -1999,15 +1989,25 @@
    "close": 850.0,
    "target": 882,
    "invalidation": 818.3,
-   "outcome": "open",
-   "barsObserved": 1
+   "outcome": "invalidated",
+   "barsObserved": 3
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "PGEO",
+   "score": 65,
+   "close": 860.0,
+   "target": 880,
+   "invalidation": 818.3,
+   "outcome": "invalidated",
+   "barsObserved": 2
   }
  ],
  "summary": {
-  "total": 643,
-  "decided": 489,
+  "total": 644,
+  "decided": 492,
   "targetFirst": 150,
-  "hitRate": 0.307
+  "hitRate": 0.305
  },
  "note": "Forward outcomes of published setups (5 bars). Small samples early on; analytics, not advice."
 }
