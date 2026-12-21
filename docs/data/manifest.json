@@ -1,9 +1,9 @@
 {
   "schemaVersion": 5,
-  "latestMarketDate": "2026-12-16",
-  "latest": "2026-12-16",
-  "generatedAt": "2026-12-16T16:30:00+07:00",
-  "lastSuccessfulDatasetLoad": "2026-12-16T16:30:00+07:00",
+  "latestMarketDate": "2026-12-21",
+  "latest": "2026-12-21",
+  "generatedAt": "2026-12-21T16:30:00+07:00",
+  "lastSuccessfulDatasetLoad": "2026-12-21T16:30:00+07:00",
   "updateSchedule": {
     "timezone": "Asia/Jakarta",
     "localTime": "16:30",
@@ -11,7 +11,7 @@
   },
   "historyRange": {
     "start": "2025-01-01",
-    "end": "2026-12-16"
+    "end": "2026-12-21"
   },
   "availableMarketDates": [
     "2025-01-02",
@@ -480,7 +480,10 @@
     "2026-12-11",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-21"
   ],
   "sourceVersions": {
     "archive": "schema-v5",
@@ -7076,6 +7079,48 @@
       "snapshotMode": "full_workbook",
       "workbook": "downloads/2026-12-16.xlsx",
       "ohlcv": "data/ohlcv/2026-12-16"
+    },
+    {
+      "marketDate": "2026-12-17",
+      "path": "data/dates/2026-12-17/",
+      "totalScanned": 962,
+      "okTickers": 914,
+      "partialTickers": 0,
+      "noDataTickers": 48,
+      "signalRows": 90,
+      "uniqueSignalTickers": 81,
+      "status": "ok",
+      "snapshotMode": "historical_ohlcv_reconstruction",
+      "workbook": null,
+      "ohlcv": "data/ohlcv/2026-12-21"
+    },
+    {
+      "marketDate": "2026-12-18",
+      "path": "data/dates/2026-12-18/",
+      "totalScanned": 962,
+      "okTickers": 914,
+      "partialTickers": 0,
+      "noDataTickers": 48,
+      "signalRows": 100,
+      "uniqueSignalTickers": 95,
+      "status": "ok",
+      "snapshotMode": "historical_ohlcv_reconstruction",
+      "workbook": null,
+      "ohlcv": "data/ohlcv/2026-12-21"
+    },
+    {
+      "marketDate": "2026-12-21",
+      "path": "data/dates/2026-12-21/",
+      "totalScanned": 962,
+      "okTickers": 907,
+      "partialTickers": 7,
+      "noDataTickers": 48,
+      "signalRows": 78,
+      "uniqueSignalTickers": 50,
+      "status": "ok",
+      "snapshotMode": "full_workbook",
+      "workbook": "downloads/2026-12-21.xlsx",
+      "ohlcv": "data/ohlcv/2026-12-21"
     }
   ]
 }

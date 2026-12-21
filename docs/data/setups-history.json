@@ -1,87 +1,7 @@
 {
  "schemaVersion": 1,
- "asOf": "2026-12-16",
+ "asOf": "2026-12-21",
  "entries": [
-  {
-   "date": "2026-10-22",
-   "ticker": "AADI",
-   "score": 75,
-   "close": 11300.0,
-   "target": 11875,
-   "invalidation": 10943,
-   "outcome": "target",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-22",
-   "ticker": "BBNI",
-   "score": 75,
-   "close": 3410.0,
-   "target": 3774,
-   "invalidation": 3246,
-   "outcome": "invalidated",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-22",
-   "ticker": "BTEK",
-   "score": 75,
-   "close": 12.0,
-   "target": 14,
-   "invalidation": 11,
-   "outcome": "invalidated",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-22",
-   "ticker": "BTPS",
-   "score": 75,
-   "close": 970.0,
-   "target": 1045,
-   "invalidation": 943,
-   "outcome": "undecided",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-22",
-   "ticker": "CMNT",
-   "score": 75,
-   "close": 760.0,
-   "target": 798,
-   "invalidation": 741,
-   "outcome": "invalidated",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-22",
-   "ticker": "CTRA",
-   "score": 75,
-   "close": 575.0,
-   "target": 619,
-   "invalidation": 563,
-   "outcome": "undecided",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-22",
-   "ticker": "ELSA",
-   "score": 75,
-   "close": 660.0,
-   "target": 685,
-   "invalidation": 649,
-   "outcome": "invalidated",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-22",
-   "ticker": "HATM",
-   "score": 75,
-   "close": 580.0,
-   "target": 671,
-   "invalidation": 559,
-   "outcome": "invalidated",
-   "barsObserved": 5
-  },
   {
    "date": "2026-10-22",
    "ticker": "HMSP",
@@ -1970,7 +1890,7 @@
    "target": 2385,
    "invalidation": 2227.5,
    "outcome": "invalidated",
-   "barsObserved": 4
+   "barsObserved": 5
   },
   {
    "date": "2026-12-10",
@@ -1980,7 +1900,7 @@
    "target": 2550,
    "invalidation": 2197.8,
    "outcome": "invalidated",
-   "barsObserved": 4
+   "barsObserved": 5
   },
   {
    "date": "2026-12-11",
@@ -1990,7 +1910,7 @@
    "target": 882,
    "invalidation": 818.3,
    "outcome": "invalidated",
-   "barsObserved": 3
+   "barsObserved": 5
   },
   {
    "date": "2026-12-14",
@@ -2000,13 +1920,93 @@
    "target": 880,
    "invalidation": 818.3,
    "outcome": "invalidated",
-   "barsObserved": 2
+   "barsObserved": 5
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "AALI",
+   "score": 80,
+   "close": 9525.0,
+   "target": 9968,
+   "invalidation": 9211,
+   "outcome": "open",
+   "barsObserved": 3
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "ADRO",
+   "score": 70,
+   "close": 2320.0,
+   "target": 2455,
+   "invalidation": 2257.2,
+   "outcome": "open",
+   "barsObserved": 3
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "FILM",
+   "score": 70,
+   "close": 286.0,
+   "target": 374,
+   "invalidation": 273,
+   "outcome": "target",
+   "barsObserved": 3
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "PGEO",
+   "score": 65,
+   "close": 805.0,
+   "target": 855,
+   "invalidation": 792.0,
+   "outcome": "invalidated",
+   "barsObserved": 3
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "CBDK",
+   "score": 60,
+   "close": 2280.0,
+   "target": 2375,
+   "invalidation": 2158.2,
+   "outcome": "open",
+   "barsObserved": 3
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "PKPK",
+   "score": 55,
+   "close": 6400.0,
+   "target": 6550,
+   "invalidation": 5717.25,
+   "outcome": "open",
+   "barsObserved": 3
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "TPIA",
+   "score": 55,
+   "close": 1170.0,
+   "target": 1290,
+   "invalidation": 1093.95,
+   "outcome": "open",
+   "barsObserved": 3
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "UNTD",
+   "score": 55,
+   "close": 56.0,
+   "target": 62,
+   "invalidation": 54.45,
+   "outcome": "invalidated",
+   "barsObserved": 3
   }
  ],
  "summary": {
-  "total": 644,
-  "decided": 492,
-  "targetFirst": 150,
+  "total": 652,
+  "decided": 495,
+  "targetFirst": 151,
   "hitRate": 0.305
  },
  "note": "Forward outcomes of published setups (5 bars). Small samples early on; analytics, not advice."
