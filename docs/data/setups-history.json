@@ -1,167 +1,7 @@
 {
  "schemaVersion": 1,
- "asOf": "2026-12-21",
+ "asOf": "2026-12-22",
  "entries": [
-  {
-   "date": "2026-10-22",
-   "ticker": "HMSP",
-   "score": 75,
-   "close": 655.0,
-   "target": 686,
-   "invalidation": 645,
-   "outcome": "invalidated",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-22",
-   "ticker": "MEDC",
-   "score": 75,
-   "close": 1450.0,
-   "target": 1527,
-   "invalidation": 1429,
-   "outcome": "invalidated",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-22",
-   "ticker": "POWR",
-   "score": 75,
-   "close": 930.0,
-   "target": 980,
-   "invalidation": 907,
-   "outcome": "invalidated",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-22",
-   "ticker": "PTBA",
-   "score": 75,
-   "close": 3180.0,
-   "target": 3350,
-   "invalidation": 2971,
-   "outcome": "target",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-22",
-   "ticker": "SIDO",
-   "score": 75,
-   "close": 350.0,
-   "target": 367,
-   "invalidation": 345,
-   "outcome": "invalidated",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-22",
-   "ticker": "SMDR",
-   "score": 75,
-   "close": 384.0,
-   "target": 438,
-   "invalidation": 369,
-   "outcome": "invalidated",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-22",
-   "ticker": "MIDI",
-   "score": 70,
-   "close": 264.0,
-   "target": 276,
-   "invalidation": 258,
-   "outcome": "target",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-22",
-   "ticker": "NANO",
-   "score": 70,
-   "close": 30.0,
-   "target": 35,
-   "invalidation": 29,
-   "outcome": "invalidated",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-22",
-   "ticker": "SNLK",
-   "score": 70,
-   "close": 232.0,
-   "target": 250,
-   "invalidation": 223,
-   "outcome": "invalidated",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-22",
-   "ticker": "BIPP",
-   "score": 60,
-   "close": 56.0,
-   "target": 80,
-   "invalidation": 53.46,
-   "outcome": "undecided",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-22",
-   "ticker": "AKRA",
-   "score": 55,
-   "close": 1320.0,
-   "target": 1352,
-   "invalidation": 1153.35,
-   "outcome": "target",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-22",
-   "ticker": "AUTO",
-   "score": 55,
-   "close": 3280.0,
-   "target": 3180,
-   "invalidation": 2821.5,
-   "outcome": "target",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-22",
-   "ticker": "BDKR",
-   "score": 55,
-   "close": 174.0,
-   "target": 192,
-   "invalidation": 151.47,
-   "outcome": "undecided",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-22",
-   "ticker": "BFIN",
-   "score": 55,
-   "close": 815.0,
-   "target": 822,
-   "invalidation": 668.25,
-   "outcome": "target",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-22",
-   "ticker": "BSML",
-   "score": 55,
-   "close": 520.0,
-   "target": 526,
-   "invalidation": 463.32,
-   "outcome": "target",
-   "barsObserved": 5
-  },
-  {
-   "date": "2026-10-22",
-   "ticker": "ENRG",
-   "score": 55,
-   "close": 815.0,
-   "target": 1072,
-   "invalidation": 762.3,
-   "outcome": "invalidated",
-   "barsObserved": 5
-  },
   {
    "date": "2026-10-22",
    "ticker": "GULA",
@@ -1930,7 +1770,7 @@
    "target": 9968,
    "invalidation": 9211,
    "outcome": "open",
-   "barsObserved": 3
+   "barsObserved": 4
   },
   {
    "date": "2026-12-16",
@@ -1940,7 +1780,7 @@
    "target": 2455,
    "invalidation": 2257.2,
    "outcome": "open",
-   "barsObserved": 3
+   "barsObserved": 4
   },
   {
    "date": "2026-12-16",
@@ -1950,7 +1790,7 @@
    "target": 374,
    "invalidation": 273,
    "outcome": "target",
-   "barsObserved": 3
+   "barsObserved": 4
   },
   {
    "date": "2026-12-16",
@@ -1960,7 +1800,7 @@
    "target": 855,
    "invalidation": 792.0,
    "outcome": "invalidated",
-   "barsObserved": 3
+   "barsObserved": 4
   },
   {
    "date": "2026-12-16",
@@ -1970,7 +1810,7 @@
    "target": 2375,
    "invalidation": 2158.2,
    "outcome": "open",
-   "barsObserved": 3
+   "barsObserved": 4
   },
   {
    "date": "2026-12-16",
@@ -1980,7 +1820,7 @@
    "target": 6550,
    "invalidation": 5717.25,
    "outcome": "open",
-   "barsObserved": 3
+   "barsObserved": 4
   },
   {
    "date": "2026-12-16",
@@ -1989,8 +1829,8 @@
    "close": 1170.0,
    "target": 1290,
    "invalidation": 1093.95,
-   "outcome": "open",
-   "barsObserved": 3
+   "outcome": "target",
+   "barsObserved": 4
   },
   {
    "date": "2026-12-16",
@@ -2000,14 +1840,174 @@
    "target": 62,
    "invalidation": 54.45,
    "outcome": "invalidated",
-   "barsObserved": 3
+   "barsObserved": 4
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "BMRI",
+   "score": 80,
+   "close": 3950.0,
+   "target": 4072,
+   "invalidation": 3896,
+   "outcome": "open",
+   "barsObserved": 1
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "BBRI",
+   "score": 75,
+   "close": 3000.0,
+   "target": 3150,
+   "invalidation": 2926,
+   "outcome": "open",
+   "barsObserved": 1
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "AALI",
+   "score": 70,
+   "close": 9375.0,
+   "target": 9425,
+   "invalidation": 8893.5,
+   "outcome": "open",
+   "barsObserved": 1
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "ADRO",
+   "score": 70,
+   "close": 2380.0,
+   "target": 2455,
+   "invalidation": 2257.2,
+   "outcome": "open",
+   "barsObserved": 1
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "AKRA",
+   "score": 70,
+   "close": 1195.0,
+   "target": 1230,
+   "invalidation": 1143.45,
+   "outcome": "open",
+   "barsObserved": 1
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "ASGR",
+   "score": 65,
+   "close": 2230.0,
+   "target": 2435,
+   "invalidation": 2178.0,
+   "outcome": "open",
+   "barsObserved": 1
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "CMRY",
+   "score": 65,
+   "close": 4130.0,
+   "target": 4285,
+   "invalidation": 4009.5,
+   "outcome": "open",
+   "barsObserved": 1
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "TAPG",
+   "score": 65,
+   "close": 1670.0,
+   "target": 1710,
+   "invalidation": 1607.2,
+   "outcome": "target",
+   "barsObserved": 1
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "AADI",
+   "score": 60,
+   "close": 9150.0,
+   "target": 9850,
+   "invalidation": 8712.0,
+   "outcome": "open",
+   "barsObserved": 1
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "AUTO",
+   "score": 60,
+   "close": 2810.0,
+   "target": 2915,
+   "invalidation": 2724.4,
+   "outcome": "open",
+   "barsObserved": 1
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "BJTM",
+   "score": 60,
+   "close": 498.0,
+   "target": 504,
+   "invalidation": 487.08,
+   "outcome": "open",
+   "barsObserved": 1
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "CTRA",
+   "score": 60,
+   "close": 446.0,
+   "target": 468,
+   "invalidation": 425.7,
+   "outcome": "open",
+   "barsObserved": 1
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "PTBA",
+   "score": 60,
+   "close": 2940.0,
+   "target": 3025,
+   "invalidation": 2801.7,
+   "outcome": "open",
+   "barsObserved": 1
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "NEST",
+   "score": 55,
+   "close": 260.0,
+   "target": 295,
+   "invalidation": 245.52,
+   "outcome": "invalidated",
+   "barsObserved": 1
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "SGER",
+   "score": 55,
+   "close": 580.0,
+   "target": 590,
+   "invalidation": 539.55,
+   "outcome": "target",
+   "barsObserved": 1
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "TPIA",
+   "score": 55,
+   "close": 1260.0,
+   "target": 1290,
+   "invalidation": 1093.95,
+   "outcome": "target",
+   "barsObserved": 1
   }
  ],
  "summary": {
-  "total": 652,
-  "decided": 495,
-  "targetFirst": 151,
-  "hitRate": 0.305
+  "total": 668,
+  "decided": 500,
+  "targetFirst": 155,
+  "hitRate": 0.31
  },
  "note": "Forward outcomes of published setups (5 bars). Small samples early on; analytics, not advice."
 }
