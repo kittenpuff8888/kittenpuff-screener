@@ -1,0 +1,549 @@
+{
+ "schemaVersion": 1,
+ "marketDate": "2026-12-28",
+ "generatedAt": "2026-12-29T06:16:29.347154+07:00",
+ "config": {
+  "minMedianValueTraded": 1000000000,
+  "minScore": 55,
+  "cvdLookback": 20,
+  "divergenceLookback": 30,
+  "sweepLookback": 20,
+  "recentIpoMaxBars": 90,
+  "weights": {
+   "location": 25,
+   "structure": 25,
+   "orderflow": 25,
+   "ownership": 15,
+   "liquidity": 10
+  }
+ },
+ "methodology": "CVD is approximated from candle structure + volume (labelled 'approx.'); KSEI is monthly-lagged context; outputs are screening analytics, not trade advice.",
+ "count": 7,
+ "setups": [
+  {
+   "ticker": "CMRY",
+   "name": "Cisarua Mountain Dairy Tbk.",
+   "sector": "Others",
+   "close": 4200.0,
+   "score": 65,
+   "components": {
+    "location": 15,
+    "structure": 20,
+    "orderflow": 20,
+    "ownership": 0,
+    "liquidity": 10
+   },
+   "entryZone": 4090,
+   "invalidation": 4009.5,
+   "target": 4285,
+   "medianValueTraded20": 7062885000,
+   "rvol": 0.4395251665108398,
+   "isRecentIpo": false,
+   "kseiFootprint": {
+    "available": true,
+    "asOf": "2026-08-31",
+    "netDeltaPP": 0.0,
+    "accumulation": false,
+    "changes": []
+   },
+   "cvdSpark": [
+    23159233,
+    25058533,
+    24796467,
+    24022298,
+    22893378,
+    20783078,
+    20381617,
+    19215917,
+    17607217,
+    16234217,
+    16844217,
+    23674528,
+    22283592,
+    20836203,
+    23931903,
+    22917188,
+    22185188,
+    21824238,
+    21938920,
+    22051860,
+    21602085,
+    22232016,
+    19833251,
+    20837371,
+    20583948,
+    18882048,
+    20437788,
+    22009788,
+    23527488,
+    22349888
+   ],
+   "dataSource": "yfinance",
+   "why": "basing at 20-day low band; failed breakdown: low swept and reclaimed; CVD(approx.) bullish divergence at lows",
+   "history": {
+    "signals": 11,
+    "hitRate": 0.36,
+    "note": "price-only core signal history for this ticker; small sample"
+   },
+   "tradingView": "https://www.tradingview.com/chart/?symbol=IDX%3ACMRY"
+  },
+  {
+   "ticker": "MNCN",
+   "name": "Media Nusantara Citra Tbk.",
+   "sector": "Others",
+   "close": 70.0,
+   "score": 65,
+   "components": {
+    "location": 15,
+    "structure": 25,
+    "orderflow": 20,
+    "ownership": 0,
+    "liquidity": 5
+   },
+   "entryZone": 70,
+   "invalidation": 68.31,
+   "target": 80,
+   "medianValueTraded20": 2400576000,
+   "rvol": 1.238538255250935,
+   "isRecentIpo": false,
+   "kseiFootprint": {
+    "available": true,
+    "asOf": "2026-08-31",
+    "netDeltaPP": 0.0,
+    "accumulation": false,
+    "changes": []
+   },
+   "cvdSpark": [
+    -1825905630,
+    -1737482987,
+    -1784938487,
+    -1797168587,
+    -1812948037,
+    -1787290137,
+    -1742892137,
+    -1697268437,
+    -1724211823,
+    -1738457823,
+    -1708044223,
+    -1720318323,
+    -1706579223,
+    -1672475923,
+    -1686532223,
+    -1690819243,
+    -1711344883,
+    -1733514583,
+    -1702498183,
+    -1679881083,
+    -1690703450,
+    -1677982000,
+    -1638403400,
+    -1631379500,
+    -1601372300,
+    -1622611100,
+    -1649678400,
+    -1657381433,
+    -1633249533,
+    -1650954233
+   ],
+   "dataSource": "yfinance",
+   "why": "basing at 20-day low band; bullish CHoCH (Internal Bullish CHoCH); CVD(approx.) bullish divergence at lows",
+   "history": {
+    "signals": 13,
+    "hitRate": 0.62,
+    "note": "price-only core signal history for this ticker; small sample"
+   },
+   "tradingView": "https://www.tradingview.com/chart/?symbol=IDX%3AMNCN"
+  },
+  {
+   "ticker": "TINS",
+   "name": "TIMAH (Persero) Tbk.",
+   "sector": "Others",
+   "close": 2830.0,
+   "score": 65,
+   "components": {
+    "location": 15,
+    "structure": 20,
+    "orderflow": 20,
+    "ownership": 0,
+    "liquidity": 10
+   },
+   "entryZone": 2798,
+   "invalidation": 2742.3,
+   "target": 3040,
+   "medianValueTraded20": 63941080000,
+   "rvol": 0.4348293359695239,
+   "isRecentIpo": false,
+   "kseiFootprint": {
+    "available": true,
+    "asOf": "2026-08-31",
+    "netDeltaPP": 0.0,
+    "accumulation": false,
+    "changes": []
+   },
+   "cvdSpark": [
+    -1519454657,
+    -1574332953,
+    -1560993089,
+    -1628826589,
+    -1675096843,
+    -1639906977,
+    -1662842669,
+    -1687369169,
+    -1737368129,
+    -1780604129,
+    -1748534964,
+    -1719343409,
+    -1674362109,
+    -1685787876,
+    -1650203601,
+    -1643318865,
+    -1663247865,
+    -1668135999,
+    -1684252479,
+    -1680727860,
+    -1698015860,
+    -1724111660,
+    -1734545623,
+    -1736033314,
+    -1750916914,
+    -1756169442,
+    -1762153371,
+    -1773571421,
+    -1769527561,
+    -1778706811
+   ],
+   "dataSource": "yfinance",
+   "why": "basing at 20-day low band; failed breakdown: low swept and reclaimed; CVD(approx.) bullish divergence at lows",
+   "history": {
+    "signals": 9,
+    "hitRate": 0.89,
+    "note": "price-only core signal history for this ticker; small sample"
+   },
+   "tradingView": "https://www.tradingview.com/chart/?symbol=IDX%3ATINS"
+  },
+  {
+   "ticker": "BMTR",
+   "name": "Global Mediacom Tbk.",
+   "sector": "Others",
+   "close": 63.0,
+   "score": 60,
+   "components": {
+    "location": 15,
+    "structure": 20,
+    "orderflow": 20,
+    "ownership": 0,
+    "liquidity": 5
+   },
+   "entryZone": 62,
+   "invalidation": 60.39,
+   "target": 71,
+   "medianValueTraded20": 1188918800,
+   "rvol": 0.8826812654127761,
+   "isRecentIpo": false,
+   "kseiFootprint": {
+    "available": true,
+    "asOf": "2026-08-31",
+    "netDeltaPP": 0.0,
+    "accumulation": false,
+    "changes": []
+   },
+   "cvdSpark": [
+    2610160005,
+    2588511672,
+    2610589905,
+    2604226105,
+    2623032705,
+    2638909905,
+    2666121505,
+    2710076405,
+    2702311172,
+    2751039072,
+    2762938972,
+    2771293005,
+    2787155605,
+    2794942272,
+    2813084352,
+    2801196402,
+    2778932802,
+    2761448702,
+    2773682002,
+    2785971502,
+    2785971502,
+    2789591069,
+    2789591069,
+    2792260302,
+    2789451902,
+    2807675002,
+    2796119542,
+    2803007775,
+    2803007775,
+    2803007775
+   ],
+   "dataSource": "yfinance",
+   "why": "basing at 20-day low band; failed breakdown: low swept and reclaimed; CVD(approx.) bullish divergence at lows",
+   "history": {
+    "signals": 13,
+    "hitRate": 0.85,
+    "note": "price-only core signal history for this ticker; small sample"
+   },
+   "tradingView": "https://www.tradingview.com/chart/?symbol=IDX%3ABMTR"
+  },
+  {
+   "ticker": "PGEO",
+   "name": "Pertamina Geothermal Energy Tb",
+   "sector": "Others",
+   "close": 790.0,
+   "score": 60,
+   "components": {
+    "location": 15,
+    "structure": 25,
+    "orderflow": 10,
+    "ownership": 0,
+    "liquidity": 10
+   },
+   "entryZone": 778,
+   "invalidation": 762.3,
+   "target": 835,
+   "medianValueTraded20": 12965238000,
+   "rvol": 1.807560548245131,
+   "isRecentIpo": false,
+   "kseiFootprint": {
+    "available": true,
+    "asOf": "2026-08-31",
+    "netDeltaPP": 0.0,
+    "accumulation": false,
+    "changes": []
+   },
+   "cvdSpark": [
+    -2518749227,
+    -2524541627,
+    -2531739027,
+    -2537935227,
+    -2543062777,
+    -2536301044,
+    -2530713586,
+    -2540478586,
+    -2540478586,
+    -2540478586,
+    -2553847986,
+    -2597176286,
+    -2577368036,
+    -2546776636,
+    -2546776636,
+    -2551733570,
+    -2555670810,
+    -2558070143,
+    -2565992076,
+    -2563513276,
+    -2560168026,
+    -2554970126,
+    -2565972366,
+    -2573351366,
+    -2573351366,
+    -2630891866,
+    -2640865126,
+    -2637203276,
+    -2624736926,
+    -2608935426
+   ],
+   "dataSource": "yfinance",
+   "why": "basing at 20-day low band; bullish CHoCH (Swing Bullish CHoCH); failed breakdown: low swept and reclaimed; absorption bar (high volume, small range at low)",
+   "history": {
+    "signals": 12,
+    "hitRate": 0.83,
+    "note": "price-only core signal history for this ticker; small sample"
+   },
+   "tradingView": "https://www.tradingview.com/chart/?symbol=IDX%3APGEO"
+  },
+  {
+   "ticker": "ULTJ",
+   "name": "Ultrajaya Milk Industry & Trad",
+   "sector": "Others",
+   "close": 1985.0,
+   "score": 60,
+   "components": {
+    "location": 15,
+    "structure": 25,
+    "orderflow": 15,
+    "ownership": 0,
+    "liquidity": 5
+   },
+   "entryZone": 1980,
+   "invalidation": 1920.8,
+   "target": 1990,
+   "medianValueTraded20": 4984507500,
+   "rvol": 1.93350095209924,
+   "isRecentIpo": false,
+   "kseiFootprint": {
+    "available": true,
+    "asOf": "2026-08-31",
+    "netDeltaPP": 0.0,
+    "accumulation": false,
+    "changes": []
+   },
+   "cvdSpark": [
+    18183744,
+    30905844,
+    28414878,
+    28414878,
+    26873144,
+    26319978,
+    18359978,
+    20046478,
+    15660118,
+    13135584,
+    13135584,
+    6999184,
+    9941584,
+    12173784,
+    11527151,
+    11121384,
+    8931484,
+    8147984,
+    6682884,
+    7861084,
+    7861084,
+    4990584,
+    457584,
+    1873484,
+    -1229016,
+    427584,
+    213264,
+    -2104736,
+    -1865002,
+    4410098
+   ],
+   "dataSource": "yfinance",
+   "why": "basing at 20-day low band; bullish CHoCH (Swing Bullish CHoCH); CVD(approx.) bullish divergence at lows",
+   "history": null,
+   "tradingView": "https://www.tradingview.com/chart/?symbol=IDX%3AULTJ"
+  },
+  {
+   "ticker": "GPRA",
+   "name": "Perdana Gapuraprima Tbk.",
+   "sector": "Others",
+   "close": 91.0,
+   "score": 55,
+   "components": {
+    "location": 0,
+    "structure": 25,
+    "orderflow": 20,
+    "ownership": 0,
+    "liquidity": 10
+   },
+   "entryZone": 86,
+   "invalidation": 84.15,
+   "target": 93,
+   "medianValueTraded20": 9833554500,
+   "rvol": 0.4463540638843255,
+   "isRecentIpo": false,
+   "kseiFootprint": {
+    "available": true,
+    "asOf": "2026-08-31",
+    "netDeltaPP": 0.0,
+    "accumulation": false,
+    "changes": []
+   },
+   "cvdSpark": [
+    2284554974,
+    2284554974,
+    2284554974,
+    2312264474,
+    2312264474,
+    2299515108,
+    2285140541,
+    2424461441,
+    2380644701,
+    2342654001,
+    2465682601,
+    2461434801,
+    2522231781,
+    2548349681,
+    2590296048,
+    2901125248,
+    2937111273,
+    2833600173,
+    2826624073,
+    2990479073,
+    2921204173,
+    3041034273,
+    3165831673,
+    3165831673,
+    3165831673,
+    3165831673,
+    3065455573,
+    3215477473,
+    3308359573,
+    3337001113
+   ],
+   "dataSource": "yfinance",
+   "why": "bullish CHoCH (Internal Bullish CHoCH); failed breakdown: low swept and reclaimed; CVD(approx.) bullish divergence at lows",
+   "history": {
+    "signals": 19,
+    "hitRate": 0.63,
+    "note": "price-only core signal history for this ticker; small sample"
+   },
+   "tradingView": "https://www.tradingview.com/chart/?symbol=IDX%3AGPRA"
+  }
+ ],
+ "quarantined": [
+  {
+   "ticker": "BNBR",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2026-05-13->2026-05-18 (175.0->111.68468475341797)"
+   ]
+  },
+  {
+   "ticker": "COCO",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2026-06-26->2026-06-29 (170.0->83.19244384765625)"
+   ]
+  },
+  {
+   "ticker": "FORU",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2026-09-11->2026-09-14 (3720.0->238.4088592529297)"
+   ]
+  },
+  {
+   "ticker": "INET",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2025-12-24->2025-12-29 (750.0->454.43414306640625)"
+   ]
+  },
+  {
+   "ticker": "MKNT",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2026-10-16->2026-10-19 (1.0->2.0)",
+    "move beyond ARA/ARB bound 2026-10-19->2026-10-20 (2.0->3.0)"
+   ]
+  },
+  {
+   "ticker": "PACK",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2026-01-09->2026-01-12 (3280.0->272.0)"
+   ]
+  },
+  {
+   "ticker": "PKPK",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2026-12-23->2026-12-28 (7075.0->700.0)"
+   ]
+  },
+  {
+   "ticker": "PPGL",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2026-10-23->2026-10-26 (468.0->280.79998779296875)"
+   ]
+  }
+ ],
+ "scanned": 915
+}
