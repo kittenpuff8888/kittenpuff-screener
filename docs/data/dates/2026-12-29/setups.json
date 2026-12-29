@@ -1,0 +1,412 @@
+{
+ "schemaVersion": 1,
+ "marketDate": "2026-12-29",
+ "generatedAt": "2026-12-30T06:19:43.607784+07:00",
+ "config": {
+  "minMedianValueTraded": 1000000000,
+  "minScore": 55,
+  "cvdLookback": 20,
+  "divergenceLookback": 30,
+  "sweepLookback": 20,
+  "recentIpoMaxBars": 90,
+  "weights": {
+   "location": 25,
+   "structure": 25,
+   "orderflow": 25,
+   "ownership": 15,
+   "liquidity": 10
+  }
+ },
+ "methodology": "CVD is approximated from candle structure + volume (labelled 'approx.'); KSEI is monthly-lagged context; outputs are screening analytics, not trade advice.",
+ "count": 5,
+ "setups": [
+  {
+   "ticker": "GPRA",
+   "name": "Perdana Gapuraprima Tbk.",
+   "sector": "Others",
+   "close": 92.0,
+   "score": 80,
+   "components": {
+    "location": 25,
+    "structure": 25,
+    "orderflow": 20,
+    "ownership": 0,
+    "liquidity": 10
+   },
+   "entryZone": 92,
+   "invalidation": 86,
+   "target": 104,
+   "medianValueTraded20": 9833554500,
+   "rvol": 1.170125433378454,
+   "isRecentIpo": false,
+   "kseiFootprint": {
+    "available": true,
+    "asOf": "2026-08-31",
+    "netDeltaPP": 0.0,
+    "accumulation": false,
+    "changes": []
+   },
+   "cvdSpark": [
+    2287448574,
+    2287448574,
+    2315158074,
+    2315158074,
+    2302408708,
+    2288034141,
+    2427355041,
+    2383538301,
+    2345547601,
+    2468576201,
+    2464328401,
+    2525125381,
+    2551243281,
+    2593189648,
+    2904018848,
+    2940004873,
+    2836493773,
+    2829517673,
+    2993372673,
+    2924097773,
+    3043927873,
+    3168725273,
+    3168725273,
+    3168725273,
+    3168725273,
+    3068349173,
+    3218371073,
+    3311253173,
+    3339894713,
+    3402750063
+   ],
+   "dataSource": "yfinance",
+   "why": "at POI OB Bull High; bullish CHoCH (Internal Bullish CHoCH); failed breakdown: low swept and reclaimed; CVD(approx.) bullish divergence at lows",
+   "history": {
+    "signals": 18,
+    "hitRate": 0.78,
+    "note": "price-only core signal history for this ticker; small sample"
+   },
+   "tradingView": "https://www.tradingview.com/chart/?symbol=IDX%3AGPRA"
+  },
+  {
+   "ticker": "CMRY",
+   "name": "Cisarua Mountain Dairy Tbk.",
+   "sector": "Others",
+   "close": 4300.0,
+   "score": 75,
+   "components": {
+    "location": 25,
+    "structure": 20,
+    "orderflow": 20,
+    "ownership": 0,
+    "liquidity": 10
+   },
+   "entryZone": 4297,
+   "invalidation": 4250,
+   "target": 4440,
+   "medianValueTraded20": 7062885000,
+   "rvol": 0.4958259739238093,
+   "isRecentIpo": false,
+   "kseiFootprint": {
+    "available": true,
+    "asOf": "2026-08-31",
+    "netDeltaPP": 0.0,
+    "accumulation": false,
+    "changes": []
+   },
+   "cvdSpark": [
+    24845651,
+    24583584,
+    23809416,
+    22680496,
+    20570196,
+    20168734,
+    19003034,
+    17394334,
+    16021334,
+    16631334,
+    23461645,
+    22070709,
+    20623320,
+    23719020,
+    22704306,
+    21972306,
+    21611356,
+    21726038,
+    21838978,
+    21389203,
+    22019133,
+    19620369,
+    20624489,
+    20371066,
+    18669166,
+    20224906,
+    21796906,
+    23314606,
+    22137006,
+    23082434
+   ],
+   "dataSource": "yfinance",
+   "why": "at POI EMA50; failed breakdown: low swept and reclaimed; CVD(approx.) bullish divergence at lows",
+   "history": {
+    "signals": 12,
+    "hitRate": 0.67,
+    "note": "price-only core signal history for this ticker; small sample"
+   },
+   "tradingView": "https://www.tradingview.com/chart/?symbol=IDX%3ACMRY"
+  },
+  {
+   "ticker": "LPKR",
+   "name": "Lippo Karawaci Tbk.",
+   "sector": "Others",
+   "close": 42.0,
+   "score": 70,
+   "components": {
+    "location": 25,
+    "structure": 20,
+    "orderflow": 20,
+    "ownership": 0,
+    "liquidity": 5
+   },
+   "entryZone": 42,
+   "invalidation": 41,
+   "target": 48,
+   "medianValueTraded20": 1337021400,
+   "rvol": 3.263032960580694,
+   "isRecentIpo": false,
+   "kseiFootprint": {
+    "available": true,
+    "asOf": "2026-08-31",
+    "netDeltaPP": 0.0,
+    "accumulation": false,
+    "changes": []
+   },
+   "cvdSpark": [
+    -16791510086,
+    -16791510086,
+    -16809314920,
+    -16872193520,
+    -16823208520,
+    -16795735020,
+    -16795735020,
+    -16782314220,
+    -16750324020,
+    -16750324020,
+    -16720462420,
+    -16765405920,
+    -16775628120,
+    -16775628120,
+    -16775628120,
+    -16775628120,
+    -16809539420,
+    -16785327120,
+    -16763734620,
+    -16802531720,
+    -16760469020,
+    -16721138020,
+    -16664147020,
+    -16679925820,
+    -16668498286,
+    -16668498286,
+    -16668498286,
+    -16668498286,
+    -16668498286,
+    -16602254736
+   ],
+   "dataSource": "yfinance",
+   "why": "at POI EMA50; failed breakdown: low swept and reclaimed; CVD(approx.) bullish divergence at lows",
+   "history": {
+    "signals": 4,
+    "hitRate": 1.0,
+    "note": "price-only core signal history for this ticker; small sample"
+   },
+   "tradingView": "https://www.tradingview.com/chart/?symbol=IDX%3ALPKR"
+  },
+  {
+   "ticker": "DKFT",
+   "name": "Central Omega Resources Tbk.",
+   "sector": "Others",
+   "close": 700.0,
+   "score": 65,
+   "components": {
+    "location": 15,
+    "structure": 25,
+    "orderflow": 20,
+    "ownership": 0,
+    "liquidity": 5
+   },
+   "entryZone": 677,
+   "invalidation": 663.3,
+   "target": 718,
+   "medianValueTraded20": 4477608000,
+   "rvol": 1.203944417289997,
+   "isRecentIpo": false,
+   "kseiFootprint": {
+    "available": true,
+    "asOf": "2026-08-31",
+    "netDeltaPP": 0.0,
+    "accumulation": false,
+    "changes": []
+   },
+   "cvdSpark": [
+    2480313,
+    3718230,
+    -1577445,
+    -5140065,
+    -5998265,
+    -5365025,
+    -6735892,
+    -3799425,
+    -6070225,
+    -3845225,
+    -6629775,
+    -410875,
+    -2055342,
+    -1730242,
+    -9171308,
+    7647625,
+    3257325,
+    -1275825,
+    13493975,
+    12634375,
+    10377542,
+    6280227,
+    12956967,
+    11309867,
+    10564339,
+    10564339,
+    9713939,
+    9054439,
+    8120939,
+    14965010
+   ],
+   "dataSource": "yfinance",
+   "why": "basing at 20-day low band; bullish CHoCH (Internal Bullish CHoCH); failed breakdown: low swept and reclaimed; CVD(approx.) bullish divergence at lows",
+   "history": {
+    "signals": 6,
+    "hitRate": 0.5,
+    "note": "price-only core signal history for this ticker; small sample"
+   },
+   "tradingView": "https://www.tradingview.com/chart/?symbol=IDX%3ADKFT"
+  },
+  {
+   "ticker": "PGEO",
+   "name": "Pertamina Geothermal Energy Tb",
+   "sector": "Others",
+   "close": 790.0,
+   "score": 65,
+   "components": {
+    "location": 15,
+    "structure": 25,
+    "orderflow": 15,
+    "ownership": 0,
+    "liquidity": 10
+   },
+   "entryZone": 763,
+   "invalidation": 747.45,
+   "target": 828,
+   "medianValueTraded20": 13397615000,
+   "rvol": 1.340022154203836,
+   "isRecentIpo": false,
+   "kseiFootprint": {
+    "available": true,
+    "asOf": "2026-08-31",
+    "netDeltaPP": 0.0,
+    "accumulation": false,
+    "changes": []
+   },
+   "cvdSpark": [
+    -2568185727,
+    -2575383127,
+    -2581579327,
+    -2586706877,
+    -2579945144,
+    -2574357686,
+    -2584122686,
+    -2584122686,
+    -2584122686,
+    -2597492086,
+    -2640820386,
+    -2621012136,
+    -2590420736,
+    -2590420736,
+    -2595377670,
+    -2599314910,
+    -2601714243,
+    -2609636176,
+    -2607157376,
+    -2603812126,
+    -2598614226,
+    -2609616466,
+    -2616995466,
+    -2616995466,
+    -2674535966,
+    -2684509226,
+    -2680847376,
+    -2668381026,
+    -2652579526,
+    -2633766826
+   ],
+   "dataSource": "yfinance",
+   "why": "basing at 20-day low band; bullish CHoCH (Swing Bullish CHoCH); failed breakdown: low swept and reclaimed; CVD(approx.) bullish divergence at lows",
+   "history": {
+    "signals": 8,
+    "hitRate": 0.88,
+    "note": "price-only core signal history for this ticker; small sample"
+   },
+   "tradingView": "https://www.tradingview.com/chart/?symbol=IDX%3APGEO"
+  }
+ ],
+ "quarantined": [
+  {
+   "ticker": "BNBR",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2026-05-13->2026-05-18 (175.0->111.68468475341797)"
+   ]
+  },
+  {
+   "ticker": "COCO",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2026-06-26->2026-06-29 (170.0->83.19244384765625)"
+   ]
+  },
+  {
+   "ticker": "FORU",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2026-09-11->2026-09-14 (3720.0->238.4088592529297)"
+   ]
+  },
+  {
+   "ticker": "INET",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2025-12-24->2025-12-29 (750.0->454.43414306640625)"
+   ]
+  },
+  {
+   "ticker": "MKNT",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2026-10-16->2026-10-19 (1.0->2.0)",
+    "move beyond ARA/ARB bound 2026-10-19->2026-10-20 (2.0->3.0)"
+   ]
+  },
+  {
+   "ticker": "PACK",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2026-01-09->2026-01-12 (3280.0->272.0)"
+   ]
+  },
+  {
+   "ticker": "PPGL",
+   "quarantined": true,
+   "issues": [
+    "move beyond ARA/ARB bound 2026-10-23->2026-10-26 (468.0->280.79998779296875)"
+   ]
+  }
+ ],
+ "scanned": 915
+}
