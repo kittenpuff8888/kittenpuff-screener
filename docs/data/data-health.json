@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-29T07:36:11.955600+07:00",
+ "generatedAt": "2026-12-29T07:41:37.797441+07:00",
  "marketDate": "2026-12-28",
  "universe": {
   "size": 915,
@@ -15,9 +15,15 @@
    "delistedCount": 0
   },
   "liveIdxRosterDiffReason": "IDX roster diff not yet computed this run",
-  "auditedAt": "2026-12-29T07:36:03.559087+07:00"
+  "auditedAt": "2026-12-29T07:41:24.975494+07:00"
  },
  "runLog": [
+  {
+   "timestamp": "2026-12-25T03:06:04.796357+07:00",
+   "marketDate": "2026-12-24",
+   "status": "NO_DATA",
+   "message": "2026-12-24 session not yet published upstream (checked IHSG); skipping this attempt without running the full pipeline. Retried at the next scheduled slot."
+  },
   {
    "timestamp": "2026-12-25T23:51:14.321882+07:00",
    "marketDate": "2026-12-25",
@@ -65,6 +71,12 @@
    "marketDate": "2026-12-28",
    "status": "SUCCESS",
    "message": "Created and validated a new dated snapshot."
+  },
+  {
+   "timestamp": "2026-12-29T07:40:25.019918+07:00",
+   "marketDate": "2026-12-28",
+   "status": "NO_CHANGE",
+   "message": "Dataset already published; last successful snapshot preserved."
   }
  ],
  "qaSummary": {
@@ -93,20 +105,12 @@
  "parity": {
   "status": "OK",
   "method": "Dual-source agreement (cached vs fresh yfinance; Investing.com adapter available in rebuild_backend/providers). True TradingView data needs a paid feed.",
-  "lastChecked": "2026-12-29T07:36:05.233577+07:00",
+  "lastChecked": "2026-12-29T07:41:30.622880+07:00",
   "checked": 15,
   "failures": [],
   "results": [
    {
-    "ticker": "AKRA",
-    "status": "ERROR: TypeError"
-   },
-   {
     "ticker": "ANTM",
-    "status": "ERROR: TypeError"
-   },
-   {
-    "ticker": "ASGR",
     "status": "ERROR: TypeError"
    },
    {
@@ -118,15 +122,15 @@
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "BBNI",
-    "status": "ERROR: TypeError"
-   },
-   {
     "ticker": "BBRI",
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "CMRY",
+    "ticker": "BMTR",
+    "status": "ERROR: TypeError"
+   },
+   {
+    "ticker": "BSBK",
     "status": "ERROR: TypeError"
    },
    {
@@ -134,19 +138,31 @@
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "GPRA",
+    "ticker": "HBAT",
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "INAI",
+    "ticker": "KBLI",
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "KBLV",
+    "ticker": "MINA",
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "KDSI",
+    "ticker": "MNCN",
+    "status": "ERROR: TypeError"
+   },
+   {
+    "ticker": "PGEO",
+    "status": "ERROR: TypeError"
+   },
+   {
+    "ticker": "PGLI",
+    "status": "ERROR: TypeError"
+   },
+   {
+    "ticker": "TINS",
     "status": "ERROR: TypeError"
    },
    {
