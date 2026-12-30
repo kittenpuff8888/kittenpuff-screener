@@ -1,9 +1,9 @@
 {
   "schemaVersion": 5,
-  "latestMarketDate": "2026-12-29",
-  "latest": "2026-12-29",
-  "generatedAt": "2026-12-29T16:30:00+07:00",
-  "lastSuccessfulDatasetLoad": "2026-12-29T16:30:00+07:00",
+  "latestMarketDate": "2026-12-30",
+  "latest": "2026-12-30",
+  "generatedAt": "2026-12-30T16:30:00+07:00",
+  "lastSuccessfulDatasetLoad": "2026-12-30T16:30:00+07:00",
   "updateSchedule": {
     "timezone": "Asia/Jakarta",
     "localTime": "16:30",
@@ -11,7 +11,7 @@
   },
   "historyRange": {
     "start": "2025-01-01",
-    "end": "2026-12-29"
+    "end": "2026-12-30"
   },
   "availableMarketDates": [
     "2025-01-02",
@@ -487,7 +487,8 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
   ],
   "sourceVersions": {
     "archive": "schema-v5",
@@ -7181,6 +7182,20 @@
       "snapshotMode": "full_workbook",
       "workbook": "downloads/2026-12-29.xlsx",
       "ohlcv": "data/ohlcv/2026-12-29"
+    },
+    {
+      "marketDate": "2026-12-30",
+      "path": "data/dates/2026-12-30/",
+      "totalScanned": 962,
+      "okTickers": 907,
+      "partialTickers": 7,
+      "noDataTickers": 48,
+      "signalRows": 82,
+      "uniqueSignalTickers": 51,
+      "status": "ok",
+      "snapshotMode": "full_workbook",
+      "workbook": "downloads/2026-12-30.xlsx",
+      "ohlcv": "data/ohlcv/2026-12-30"
     }
   ]
 }

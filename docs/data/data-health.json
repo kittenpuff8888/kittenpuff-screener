@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-31T04:32:00.979390+07:00",
- "marketDate": "2026-12-29",
+ "generatedAt": "2026-12-31T06:00:33.173995+07:00",
+ "marketDate": "2026-12-30",
  "universe": {
   "size": 915,
   "source": "KSEI workbook roster",
@@ -15,7 +15,7 @@
    "delistedCount": 0
   },
   "liveIdxRosterDiffReason": "IDX roster diff not yet computed this run",
-  "auditedAt": "2026-12-31T04:31:49.246530+07:00"
+  "auditedAt": "2026-12-31T06:00:21.834653+07:00"
  },
  "runLog": [
   {
@@ -55,16 +55,16 @@
    "message": "No valid IDX session was available for 2026-12-30; latest observed OHLCV date was 2026-12-29. The last successful snapshot was preserved."
   },
   {
-   "timestamp": "2026-12-31T03:07:58.157605+07:00",
+   "timestamp": "2026-12-31T04:35:31.626617+07:00",
    "marketDate": "2026-12-30",
    "status": "STARTED",
    "message": "Daily update pipeline started."
   },
   {
-   "timestamp": "2026-12-31T04:29:48.248451+07:00",
+   "timestamp": "2026-12-31T05:58:32.681924+07:00",
    "marketDate": "2026-12-30",
-   "status": "NO_DATA",
-   "message": "No valid IDX session was available for 2026-12-30; latest observed OHLCV date was 2026-12-29. The last successful snapshot was preserved."
+   "status": "SUCCESS",
+   "message": "Created and validated a new dated snapshot."
   }
  ],
  "qaSummary": {
@@ -93,7 +93,7 @@
  "parity": {
   "status": "OK",
   "method": "Dual-source agreement (cached vs fresh yfinance; Investing.com adapter available in rebuild_backend/providers). True TradingView data needs a paid feed.",
-  "lastChecked": "2026-12-31T04:31:51.263837+07:00",
+  "lastChecked": "2026-12-31T06:00:24.027991+07:00",
   "checked": 15,
   "failures": [],
   "results": [
@@ -161,85 +161,85 @@
   "note": "Price exact-match required (discrete IDX ticks); volume tolerance 0.5%. PARITY_FAIL tickers are excluded from swing setups this run."
  },
  "setups": {
-  "count": 5,
+  "count": 11,
   "scanned": 915,
   "quarantined": 7,
   "spotCheckSample": [
    {
     "ticker": "ANTM",
-    "date": "2026-12-29",
-    "close": 2470.0,
-    "volume": 53082500.0,
+    "date": "2026-12-30",
+    "close": 2500.0,
+    "volume": 29225400.0,
     "source": "yfinance"
    },
    {
     "ticker": "ASII",
-    "date": "2026-12-29",
-    "close": 5500.0,
-    "volume": 28206900.0,
+    "date": "2026-12-30",
+    "close": 5525.0,
+    "volume": 38337000.0,
     "source": "yfinance"
    },
    {
     "ticker": "BBCA",
-    "date": "2026-12-29",
-    "close": 5975.0,
-    "volume": 73363000.0,
+    "date": "2026-12-30",
+    "close": 6050.0,
+    "volume": 128786900.0,
     "source": "yfinance"
    },
    {
     "ticker": "BBRI",
-    "date": "2026-12-29",
-    "close": 3040.0,
-    "volume": 171636200.0,
+    "date": "2026-12-30",
+    "close": 3060.0,
+    "volume": 275273100.0,
     "source": "yfinance"
    },
    {
     "ticker": "TLKM",
-    "date": "2026-12-29",
-    "close": 2180.0,
-    "volume": 74809900.0,
+    "date": "2026-12-30",
+    "close": 2170.0,
+    "volume": 70627300.0,
     "source": "yfinance"
    },
    {
     "ticker": "GPRA",
-    "date": "2026-12-29",
-    "close": 92.0,
-    "volume": null,
-    "source": "yfinance"
-   },
-   {
-    "ticker": "CMRY",
-    "date": "2026-12-29",
-    "close": 4300.0,
+    "date": "2026-12-30",
+    "close": 95.0,
     "volume": null,
     "source": "yfinance"
    },
    {
     "ticker": "LPKR",
-    "date": "2026-12-29",
-    "close": 42.0,
+    "date": "2026-12-30",
+    "close": 44.0,
     "volume": null,
     "source": "yfinance"
    },
    {
-    "ticker": "DKFT",
-    "date": "2026-12-29",
-    "close": 700.0,
+    "ticker": "AALI",
+    "date": "2026-12-30",
+    "close": 9250.0,
+    "volume": null,
+    "source": "yfinance"
+   },
+   {
+    "ticker": "BIKE",
+    "date": "2026-12-30",
+    "close": 4960.0,
     "volume": null,
     "source": "yfinance"
    },
    {
     "ticker": "PGEO",
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "close": 790.0,
     "volume": null,
     "source": "yfinance"
    }
   ],
   "forwardOutcomes": {
-   "total": 685,
-   "decided": 523,
-   "targetFirst": 167,
+   "total": 690,
+   "decided": 526,
+   "targetFirst": 168,
    "hitRate": 0.319
   }
  },
@@ -248,70 +248,70 @@
   "tickers": [
    {
     "ticker": "ANTM",
-    "date": "2026-12-29",
-    "close": 2470.0,
-    "volume": 53082500.0,
+    "date": "2026-12-30",
+    "close": 2500.0,
+    "volume": 29225400.0,
     "source": "yfinance"
    },
    {
     "ticker": "ASII",
-    "date": "2026-12-29",
-    "close": 5500.0,
-    "volume": 28206900.0,
+    "date": "2026-12-30",
+    "close": 5525.0,
+    "volume": 38337000.0,
     "source": "yfinance"
    },
    {
     "ticker": "BBCA",
-    "date": "2026-12-29",
-    "close": 5975.0,
-    "volume": 73363000.0,
+    "date": "2026-12-30",
+    "close": 6050.0,
+    "volume": 128786900.0,
     "source": "yfinance"
    },
    {
     "ticker": "BBRI",
-    "date": "2026-12-29",
-    "close": 3040.0,
-    "volume": 171636200.0,
+    "date": "2026-12-30",
+    "close": 3060.0,
+    "volume": 275273100.0,
     "source": "yfinance"
    },
    {
     "ticker": "TLKM",
-    "date": "2026-12-29",
-    "close": 2180.0,
-    "volume": 74809900.0,
+    "date": "2026-12-30",
+    "close": 2170.0,
+    "volume": 70627300.0,
     "source": "yfinance"
    },
    {
     "ticker": "GPRA",
-    "date": "2026-12-29",
-    "close": 92.0,
-    "volume": null,
-    "source": "yfinance"
-   },
-   {
-    "ticker": "CMRY",
-    "date": "2026-12-29",
-    "close": 4300.0,
+    "date": "2026-12-30",
+    "close": 95.0,
     "volume": null,
     "source": "yfinance"
    },
    {
     "ticker": "LPKR",
-    "date": "2026-12-29",
-    "close": 42.0,
+    "date": "2026-12-30",
+    "close": 44.0,
     "volume": null,
     "source": "yfinance"
    },
    {
-    "ticker": "DKFT",
-    "date": "2026-12-29",
-    "close": 700.0,
+    "ticker": "AALI",
+    "date": "2026-12-30",
+    "close": 9250.0,
+    "volume": null,
+    "source": "yfinance"
+   },
+   {
+    "ticker": "BIKE",
+    "date": "2026-12-30",
+    "close": 4960.0,
     "volume": null,
     "source": "yfinance"
    },
    {
     "ticker": "PGEO",
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "close": 790.0,
     "volume": null,
     "source": "yfinance"
