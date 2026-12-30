@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-30T06:19:44.823246+07:00",
+ "generatedAt": "2026-12-31T01:42:14.713679+07:00",
  "marketDate": "2026-12-29",
  "universe": {
   "size": 915,
@@ -15,21 +15,9 @@
    "delistedCount": 0
   },
   "liveIdxRosterDiffReason": "IDX roster diff not yet computed this run",
-  "auditedAt": "2026-12-30T06:19:33.828392+07:00"
+  "auditedAt": "2026-12-31T01:42:02.969090+07:00"
  },
  "runLog": [
-  {
-   "timestamp": "2026-12-29T06:14:31.581303+07:00",
-   "marketDate": "2026-12-28",
-   "status": "NO_DATA",
-   "message": "No valid IDX session was available for 2026-12-28; latest observed OHLCV date was 2026-12-23. The last successful snapshot was preserved."
-  },
-  {
-   "timestamp": "2026-12-29T06:20:52.061839+07:00",
-   "marketDate": "2026-12-28",
-   "status": "STARTED",
-   "message": "Daily update pipeline started."
-  },
   {
    "timestamp": "2026-12-29T07:34:56.126316+07:00",
    "marketDate": "2026-12-28",
@@ -65,6 +53,18 @@
    "marketDate": "2026-12-29",
    "status": "SUCCESS",
    "message": "Created and validated a new dated snapshot."
+  },
+  {
+   "timestamp": "2026-12-31T00:18:48.790411+07:00",
+   "marketDate": "2026-12-30",
+   "status": "STARTED",
+   "message": "Daily update pipeline started."
+  },
+  {
+   "timestamp": "2026-12-31T01:40:31.973373+07:00",
+   "marketDate": "2026-12-30",
+   "status": "NO_DATA",
+   "message": "No valid IDX session was available for 2026-12-30; latest observed OHLCV date was 2026-12-29. The last successful snapshot was preserved."
   }
  ],
  "qaSummary": {
@@ -93,7 +93,7 @@
  "parity": {
   "status": "OK",
   "method": "Dual-source agreement (cached vs fresh yfinance; Investing.com adapter available in rebuild_backend/providers). True TradingView data needs a paid feed.",
-  "lastChecked": "2026-12-30T06:19:36.356714+07:00",
+  "lastChecked": "2026-12-31T01:42:05.100202+07:00",
   "checked": 15,
   "failures": [],
   "results": [
@@ -106,6 +106,14 @@
     "status": "ERROR: TypeError"
    },
    {
+    "ticker": "AWAN",
+    "status": "ERROR: TypeError"
+   },
+   {
+    "ticker": "AXIO",
+    "status": "ERROR: TypeError"
+   },
+   {
     "ticker": "BBCA",
     "status": "ERROR: TypeError"
    },
@@ -114,43 +122,35 @@
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "BMTR",
-    "status": "ERROR: TypeError"
-   },
-   {
-    "ticker": "BSBK",
-    "status": "ERROR: TypeError"
-   },
-   {
     "ticker": "CMRY",
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "HBAT",
+    "ticker": "DKFT",
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "KBLI",
+    "ticker": "FISH",
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "MINA",
+    "ticker": "GPRA",
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "MNCN",
+    "ticker": "GSMF",
+    "status": "ERROR: TypeError"
+   },
+   {
+    "ticker": "JSPT",
+    "status": "ERROR: TypeError"
+   },
+   {
+    "ticker": "LPKR",
     "status": "ERROR: TypeError"
    },
    {
     "ticker": "PGEO",
-    "status": "ERROR: TypeError"
-   },
-   {
-    "ticker": "PGLI",
-    "status": "ERROR: TypeError"
-   },
-   {
-    "ticker": "TINS",
     "status": "ERROR: TypeError"
    },
    {

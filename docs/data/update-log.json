@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "timestamp": "2026-11-26T06:51:58.191548+07:00",
-      "marketDate": "2026-11-25",
-      "status": "STARTED",
-      "message": "Daily update pipeline started."
-    },
-    {
-      "timestamp": "2026-11-26T08:11:57.161301+07:00",
-      "marketDate": "2026-11-25",
-      "status": "SUCCESS",
-      "message": "Created and validated a new dated snapshot."
-    },
-    {
       "timestamp": "2026-11-27T03:37:35.831052+07:00",
       "marketDate": "2026-11-26",
       "status": "STARTED",
@@ -599,6 +587,18 @@
       "marketDate": "2026-12-29",
       "status": "SUCCESS",
       "message": "Created and validated a new dated snapshot."
+    },
+    {
+      "timestamp": "2026-12-31T00:18:48.790411+07:00",
+      "marketDate": "2026-12-30",
+      "status": "STARTED",
+      "message": "Daily update pipeline started."
+    },
+    {
+      "timestamp": "2026-12-31T01:40:31.973373+07:00",
+      "marketDate": "2026-12-30",
+      "status": "NO_DATA",
+      "message": "No valid IDX session was available for 2026-12-30; latest observed OHLCV date was 2026-12-29. The last successful snapshot was preserved."
     }
   ]
 }
