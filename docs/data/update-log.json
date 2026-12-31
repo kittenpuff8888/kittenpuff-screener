@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "timestamp": "2026-11-28T04:51:55.551862+07:00",
-      "marketDate": "2026-11-27",
-      "status": "NO_DATA",
-      "message": "No valid IDX session was available for 2026-11-27; latest observed OHLCV date was 2026-11-26. The last successful snapshot was preserved."
-    },
-    {
       "timestamp": "2026-11-28T06:18:21.470005+07:00",
       "marketDate": "2026-11-27",
       "status": "STARTED",
@@ -596,6 +590,12 @@
     },
     {
       "timestamp": "2027-01-01T03:18:50.026483+07:00",
+      "marketDate": "2026-12-31",
+      "status": "NO_DATA",
+      "message": "2026-12-31 session not yet published upstream (checked IHSG); skipping this attempt without running the full pipeline. Retried at the next scheduled slot."
+    },
+    {
+      "timestamp": "2027-01-01T04:01:01.754242+07:00",
       "marketDate": "2026-12-31",
       "status": "NO_DATA",
       "message": "2026-12-31 session not yet published upstream (checked IHSG); skipping this attempt without running the full pipeline. Retried at the next scheduled slot."
