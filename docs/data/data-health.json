@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2027-01-01T00:32:50.341276+07:00",
+ "generatedAt": "2027-01-01T01:44:29.700908+07:00",
  "marketDate": "2026-12-30",
  "universe": {
   "size": 915,
@@ -15,15 +15,9 @@
    "delistedCount": 0
   },
   "liveIdxRosterDiffReason": "IDX roster diff not yet computed this run",
-  "auditedAt": "2027-01-01T00:32:39.114264+07:00"
+  "auditedAt": "2027-01-01T01:44:18.954484+07:00"
  },
  "runLog": [
-  {
-   "timestamp": "2026-12-30T03:21:29.450125+07:00",
-   "marketDate": "2026-12-29",
-   "status": "NO_DATA",
-   "message": "No valid IDX session was available for 2026-12-29; latest observed OHLCV date was 2026-12-28. The last successful snapshot was preserved."
-  },
   {
    "timestamp": "2026-12-30T04:55:12.969273+07:00",
    "marketDate": "2026-12-29",
@@ -65,6 +59,12 @@
    "marketDate": "2026-12-31",
    "status": "NO_DATA",
    "message": "2026-12-31 session not yet published upstream (checked IHSG); skipping this attempt without running the full pipeline. Retried at the next scheduled slot."
+  },
+  {
+   "timestamp": "2027-01-01T01:42:35.286779+07:00",
+   "marketDate": "2026-12-31",
+   "status": "NO_DATA",
+   "message": "2026-12-31 session not yet published upstream (checked IHSG); skipping this attempt without running the full pipeline. Retried at the next scheduled slot."
   }
  ],
  "qaSummary": {
@@ -93,7 +93,7 @@
  "parity": {
   "status": "OK",
   "method": "Dual-source agreement (cached vs fresh yfinance; Investing.com adapter available in rebuild_backend/providers). True TradingView data needs a paid feed.",
-  "lastChecked": "2027-01-01T00:32:44.657968+07:00",
+  "lastChecked": "2027-01-01T01:44:22.066775+07:00",
   "checked": 15,
   "failures": [],
   "results": [
@@ -106,19 +106,15 @@
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "APLI",
-    "status": "ERROR: TypeError"
-   },
-   {
     "ticker": "ASII",
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "BATR",
+    "ticker": "BBCA",
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "BBCA",
+    "ticker": "BBNI",
     "status": "ERROR: TypeError"
    },
    {
@@ -130,11 +126,23 @@
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "CTRA",
+    "ticker": "BRAM",
+    "status": "ERROR: TypeError"
+   },
+   {
+    "ticker": "DGNS",
     "status": "ERROR: TypeError"
    },
    {
     "ticker": "GPRA",
+    "status": "ERROR: TypeError"
+   },
+   {
+    "ticker": "HADE",
+    "status": "ERROR: TypeError"
+   },
+   {
+    "ticker": "KEEN",
     "status": "ERROR: TypeError"
    },
    {
@@ -146,15 +154,7 @@
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "SMIL",
-    "status": "ERROR: TypeError"
-   },
-   {
     "ticker": "TLKM",
-    "status": "ERROR: TypeError"
-   },
-   {
-    "ticker": "WAPO",
     "status": "ERROR: TypeError"
    }
   ],
