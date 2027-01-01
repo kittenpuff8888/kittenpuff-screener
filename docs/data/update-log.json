@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "timestamp": "2026-12-01T08:33:39.209210+07:00",
-      "marketDate": "2026-11-30",
-      "status": "SUCCESS",
-      "message": "Created and validated a new dated snapshot."
-    },
-    {
       "timestamp": "2026-12-01T10:17:23.667830+07:00",
       "marketDate": "2026-11-30",
       "status": "NO_CHANGE",
@@ -596,6 +590,12 @@
     },
     {
       "timestamp": "2027-01-02T03:36:13.545482+07:00",
+      "marketDate": "2027-01-01",
+      "status": "NO_DATA",
+      "message": "2027-01-01 session not yet published upstream (checked IHSG); skipping this attempt without running the full pipeline. Retried at the next scheduled slot."
+    },
+    {
+      "timestamp": "2027-01-02T04:26:42.363593+07:00",
       "marketDate": "2027-01-01",
       "status": "NO_DATA",
       "message": "2027-01-01 session not yet published upstream (checked IHSG); skipping this attempt without running the full pipeline. Retried at the next scheduled slot."
