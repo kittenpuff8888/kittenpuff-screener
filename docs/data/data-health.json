@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2027-01-01T04:02:42.193533+07:00",
+ "generatedAt": "2027-01-02T00:45:24.066423+07:00",
  "marketDate": "2026-12-30",
  "universe": {
   "size": 915,
@@ -15,15 +15,9 @@
    "delistedCount": 0
   },
   "liveIdxRosterDiffReason": "IDX roster diff not yet computed this run",
-  "auditedAt": "2027-01-01T04:02:30.100706+07:00"
+  "auditedAt": "2027-01-02T00:45:11.200342+07:00"
  },
  "runLog": [
-  {
-   "timestamp": "2026-12-31T01:46:12.722462+07:00",
-   "marketDate": "2026-12-30",
-   "status": "STARTED",
-   "message": "Daily update pipeline started."
-  },
   {
    "timestamp": "2026-12-31T03:02:29.874193+07:00",
    "marketDate": "2026-12-30",
@@ -65,6 +59,12 @@
    "marketDate": "2026-12-31",
    "status": "NO_DATA",
    "message": "2026-12-31 session not yet published upstream (checked IHSG); skipping this attempt without running the full pipeline. Retried at the next scheduled slot."
+  },
+  {
+   "timestamp": "2027-01-02T00:43:28.526900+07:00",
+   "marketDate": "2027-01-01",
+   "status": "NO_DATA",
+   "message": "2027-01-01 session not yet published upstream (checked IHSG); skipping this attempt without running the full pipeline. Retried at the next scheduled slot."
   }
  ],
  "qaSummary": {
@@ -93,7 +93,7 @@
  "parity": {
   "status": "OK",
   "method": "Dual-source agreement (cached vs fresh yfinance; Investing.com adapter available in rebuild_backend/providers). True TradingView data needs a paid feed.",
-  "lastChecked": "2027-01-01T04:02:32.992235+07:00",
+  "lastChecked": "2027-01-02T00:45:14.533282+07:00",
   "checked": 15,
   "failures": [],
   "results": [
@@ -106,15 +106,7 @@
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "APLI",
-    "status": "ERROR: TypeError"
-   },
-   {
     "ticker": "ASII",
-    "status": "ERROR: TypeError"
-   },
-   {
-    "ticker": "BATR",
     "status": "ERROR: TypeError"
    },
    {
@@ -130,11 +122,19 @@
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "CTRA",
+    "ticker": "BTPS",
     "status": "ERROR: TypeError"
    },
    {
     "ticker": "GPRA",
+    "status": "ERROR: TypeError"
+   },
+   {
+    "ticker": "HAIS",
+    "status": "ERROR: TypeError"
+   },
+   {
+    "ticker": "KRYA",
     "status": "ERROR: TypeError"
    },
    {
@@ -146,15 +146,15 @@
     "status": "ERROR: TypeError"
    },
    {
-    "ticker": "SMIL",
+    "ticker": "PTMP",
+    "status": "ERROR: TypeError"
+   },
+   {
+    "ticker": "PTRO",
     "status": "ERROR: TypeError"
    },
    {
     "ticker": "TLKM",
-    "status": "ERROR: TypeError"
-   },
-   {
-    "ticker": "WAPO",
     "status": "ERROR: TypeError"
    }
   ],
